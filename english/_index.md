@@ -3,6 +3,8 @@ title: Aspose.Tasks Product Family
 additionalTitle: Aspose API References
 description: "Aspose.Tasks Product Family is a set of libraries that enables .NET/Java/C++/Python applications to create, modify, convert, and print MPP, Primavera XML files."
 type: docs
+layout: family
+family: tasks
 weight: 10
 url: /
 ---
