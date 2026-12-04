@@ -3,6 +3,10 @@ title: Aspose.Tasks 产品系列
 additionalTitle: Aspose API 参考
 description: "Aspose.Tasks 产品系列是一组库，使 .NET/Java/C++ 应用程序能够创建、修改、转换和打印 MPP、Primavera XML 文件。"
 type: docs
+layout: family
+family: tasks
+family_translated: [net]
+family_english: ["net/aspose.tasks.primavera"]
 weight: 10
 url: /zh/
 ---

@@ -3,6 +3,10 @@ title: Aspose.Tasks 製品ファミリー
 additionalTitle: Aspose API リファレンス
 description: "Aspose.Tasks 製品ファミリは、.NET/Java/C++/Python アプリケーションが MPP、Primavera XML ファイルを作成、変更、変換、および印刷できるようにする一連のライブラリです。"
 type: docs
+layout: family
+family: tasks
+family_translated: [net]
+family_english: ["net/aspose.tasks.primavera"]
 weight: 10
 url: /ja/
 ---

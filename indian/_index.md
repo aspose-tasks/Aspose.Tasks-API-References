@@ -3,6 +3,10 @@ title: Aspose.Tasks उत्पाद परिवार
 additionalTitle: Aspose एपीआई संदर्भ
 description: "Aspose.Tasks उत्पाद परिवार पुस्तकालयों का एक सेट है जो .NET/Java/C++/Python अनुप्रयोगों को MPP, Primavera XML फ़ाइलों को बनाने, संशोधित करने, परिवर्तित करने और प्रिंट करने में सक्षम बनाता है।"
 type: docs
+layout: family
+family: tasks
+family_translated: [net]
+family_english: ["net/aspose.tasks.primavera"]
 weight: 10
 url: /hi/
 ---
