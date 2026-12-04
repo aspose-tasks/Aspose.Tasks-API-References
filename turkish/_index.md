@@ -3,6 +3,10 @@ title: Aspose.Tasks Ürün Ailesi
 additionalTitle: Aspose API Referansları
 description: "Aspose.Tasks Ürün Ailesi, .NET/Java/C++ uygulamalarının MPP, Primavera XML dosyaları oluşturmasını, değiştirmesini, dönüştürmesini ve yazdırmasını sağlayan bir kitaplıklar kümesidir."
 type: docs
+layout: family
+family: tasks
+family_translated: [net]
+family_english: ["net/aspose.tasks.primavera"]
 weight: 10
 url: /tr/
 ---

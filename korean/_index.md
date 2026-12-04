@@ -3,6 +3,10 @@ title: Aspose.Tasks 제품군
 additionalTitle: Aspose API 참조
 description: "Aspose.Tasks 제품군은 .NET/Java/C++/Python 애플리케이션이 MPP, Primavera XML 파일을 생성, 수정, 변환 및 인쇄할 수 있도록 하는 라이브러리 세트입니다."
 type: docs
+layout: family
+family: tasks
+family_translated: [net]
+family_english: ["net/aspose.tasks.primavera"]
 weight: 10
 url: /ko/
 ---

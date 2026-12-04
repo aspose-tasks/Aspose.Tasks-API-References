@@ -3,6 +3,10 @@ title: Familia de productos Aspose.Tasks
 additionalTitle: Referencias de la API de Aspose
 description: "Aspose.Tasks Product Family es un conjunto de bibliotecas que permite que las aplicaciones .NET/Java/C++ creen, modifiquen, conviertan e impriman archivos MPP, Primavera XML."
 type: docs
+layout: family
+family: tasks
+family_translated: [net]
+family_english: ["net/aspose.tasks.primavera"]
 weight: 10
 url: /es/
 ---
