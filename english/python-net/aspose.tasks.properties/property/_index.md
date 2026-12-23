@@ -11,12 +11,11 @@ url: /python-net/aspose.tasks.properties/property/
 
 Represents a base class of a property.
 
-The Property type exposes the following members:
 ## Properties
 | Name | Description |
 | :- | :- |
-|name|Gets a name of the property.|
-|value|Gets or sets a value of the property.|
+|<a id="member-name"></a><a id="member-name-c35e26ded0ecf5a176f1"></a>[`name`](/tasks/python-net/aspose.tasks.properties/property/name/)|Gets a name of the property.|
+|<a id="member-value"></a><a id="member-value-8ac585c2ae7e7167ac13"></a>[`value`](/tasks/python-net/aspose.tasks.properties/property/value/)|Gets or sets a value of the property.|
 
 ### See Also
 

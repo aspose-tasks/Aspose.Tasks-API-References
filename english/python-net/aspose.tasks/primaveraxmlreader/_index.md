@@ -3,7 +3,7 @@ title: PrimaveraXmlReader
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 820
+weight: 920
 url: /python-net/aspose.tasks/primaveraxmlreader/
 ---
 
@@ -11,18 +11,19 @@ url: /python-net/aspose.tasks/primaveraxmlreader/
 
 Represents a reader which allows to retrieve Project UIDs from Primavera Xml file.
 
-The PrimaveraXmlReader type exposes the following members:
+**Inheritance:** [aspose.tasks.PrimaveraBaseReader](/tasks/python-net/aspose.tasks/primaverabasereader/)
+
 ## Constructors
 | Name | Description |
 | :- | :- |
-|PrimaveraXmlReader(template_path)|Initializes a new instance of the [PrimaveraXmlReader](/tasks/python-net/aspose.tasks/primaveraxmlreader/) class.|
-|PrimaveraXmlReader(stream)|Initializes a new instance of the [PrimaveraXmlReader](/tasks/python-net/aspose.tasks/primaveraxmlreader/) class.|
+|<a id="member-__init__"></a><a id="member-__init__-b737191eb9d84d2b6f8d"></a>[`PrimaveraXmlReader(stream)`](/tasks/python-net/aspose.tasks/primaveraxmlreader/__init__/#member-__init__-b737191eb9d84d2b6f8d)|Initializes a new instance of the [PrimaveraXmlReader](/tasks/python-net/aspose.tasks/primaveraxmlreader/) class.|
+|<a id="member-__init__-7cc18e38ee08bdb0e7cd"></a>[`PrimaveraXmlReader(template_path)`](/tasks/python-net/aspose.tasks/primaveraxmlreader/__init__/#member-__init__-7cc18e38ee08bdb0e7cd)|Initializes a new instance of the [PrimaveraXmlReader](/tasks/python-net/aspose.tasks/primaveraxmlreader/) class.|
 ## Methods
 | Name | Description |
 | :- | :- |
-|get_project_uids()|Return a list of the projects' unique identifiers.|
-|get_project_infos()|Return a list of the project's short info objects.|
-|load_project(project_uid)|Loads the project with the specified unique identifier.|
+|[`get_project_infos()`](/tasks/python-net/aspose.tasks/primaverabasereader/get_project_infos/)|Return a list of the project's short info objects. (Inherited from [PrimaveraBaseReader](/tasks/python-net/aspose.tasks/primaverabasereader/))|
+|[`get_project_uids()`](/tasks/python-net/aspose.tasks/primaverabasereader/get_project_uids/)|Return a list of the projects' unique identifiers. (Inherited from [PrimaveraBaseReader](/tasks/python-net/aspose.tasks/primaverabasereader/))|
+|[`load_project(arg0)`](/tasks/python-net/aspose.tasks/primaverabasereader/load_project/)|Loads the project with the specified unique identifier. (Inherited from [PrimaveraBaseReader](/tasks/python-net/aspose.tasks/primaverabasereader/))|
 
 ### See Also
 

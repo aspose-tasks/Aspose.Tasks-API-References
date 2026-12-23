@@ -8,8 +8,6 @@ url: /python-net/aspose.tasks.saving/
 ---
 
 
-Contains classes for saving a project to different formats.
-
 ## Classes
 | Class | Description |
 | :- | :- |
@@ -24,12 +22,12 @@ Contains classes for saving a project to different formats.
 |[PdfSaveOptions](/tasks/python-net/aspose.tasks.saving/pdfsaveoptions/)|Allows to specify additional options when rendering project pages to PDF.|
 |[PrimaveraSaveOptions](/tasks/python-net/aspose.tasks.saving/primaverasaveoptions/)|Allows to specify additional options when saving project to Primavera XER format.|
 |[PrimaveraXmlSaveOptions](/tasks/python-net/aspose.tasks.saving/primaveraxmlsaveoptions/)|Allows to specify additional options when saving project to Primavera xml format.|
-|[PrintOptions](/tasks/python-net/aspose.tasks.saving/printoptions/)|Allows to specify additional options when printing project.|
-|[SaveOptions](/tasks/python-net/aspose.tasks.saving/saveoptions/)|This is an abstract base class for classes that allow the user to specify additional options when saving a project<br/>            into a particular format.|
+|[SaveOptions](/tasks/python-net/aspose.tasks.saving/saveoptions/)|This is an abstract base class for classes that allow the user to specify additional options when saving a project into a particular format.|
 |[SaveTemplateOptions](/tasks/python-net/aspose.tasks.saving/savetemplateoptions/)|Allows to specify additional options when saving a project as a template.|
 |[SimpleSaveOptions](/tasks/python-net/aspose.tasks.saving/simplesaveoptions/)|This is an abstract base class that allow the user to specify basic options when saving a project into a particular format.|
 |[Spreadsheet2003SaveOptions](/tasks/python-net/aspose.tasks.saving/spreadsheet2003saveoptions/)|Allows to specify additional options when rendering project pages to Spreadsheet2003.|
 |[SvgOptions](/tasks/python-net/aspose.tasks.saving/svgoptions/)|Allows to specify additional options when rendering project pages to SVG.|
+|[TaskLinkDrawingCallbackDelegate](/tasks/python-net/aspose.tasks.saving/tasklinkdrawingcallbackdelegate/)|Represents a callback that is called when a task link is rendered in a Gantt chart view.|
 |[XamlOptions](/tasks/python-net/aspose.tasks.saving/xamloptions/)|/// Allows to specify additional options when rendering project pages to XAML.|
 |[XlsxOptions](/tasks/python-net/aspose.tasks.saving/xlsxoptions/)|Allows to specify additional options when rendering project pages to XLSX.|
 |[XpsOptions](/tasks/python-net/aspose.tasks.saving/xpsoptions/)|Allows to specify additional options when rendering project pages to XPS.|

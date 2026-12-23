@@ -3,7 +3,7 @@ title: HourLabelDisplay
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2580
+weight: 2630
 url: /python-net/aspose.tasks/hourlabeldisplay/
 ---
 
@@ -14,9 +14,9 @@ Specifies how the hour label displays.
 ## Members
 | Member name | Description |
 | :- | :- |
-|H|"h" label.|
-|HR|"hr" label.|
-|HOUR|"hour(s)" label.|
+|<a id="member-H"></a>`H`|"h" label.|
+|<a id="member-HR"></a>`HR`|"hr" label.|
+|<a id="member-HOUR"></a>`HOUR`|"hour(s)" label.|
 
 ### See Also
 

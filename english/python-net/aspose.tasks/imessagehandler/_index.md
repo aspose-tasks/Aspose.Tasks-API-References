@@ -3,7 +3,7 @@ title: IMessageHandler
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 520
+weight: 570
 url: /python-net/aspose.tasks/imessagehandler/
 ---
 
@@ -11,11 +11,10 @@ url: /python-net/aspose.tasks/imessagehandler/
 
 Represents a callback the results of resource leveling.
 
-The IMessageHandler type exposes the following members:
 ## Methods
 | Name | Description |
 | :- | :- |
-|message(level, message)|Aspose.Tasks invokes this method when outputs a message.|
+|<a id="member-message"></a><a id="member-message-ff391c1b57384652fc2b"></a>[`message(level, message)`](/tasks/python-net/aspose.tasks/imessagehandler/message/)|Aspose.Tasks invokes this method when outputs a message.|
 
 ### See Also
 

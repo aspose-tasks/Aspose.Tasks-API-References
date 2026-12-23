@@ -3,7 +3,7 @@ title: CustomPropertyType
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 60
+weight: 120
 url: /python-net/aspose.tasks.properties/custompropertytype/
 ---
 
@@ -14,11 +14,11 @@ Represents a custom property type enumeration.
 ## Members
 | Member name | Description |
 | :- | :- |
-|NONE|The property has no type.|
-|STRING|The property is a string value.|
-|DATE_TIME|The property is a date time value.|
-|NUMBER|The property is an integer number.|
-|BOOLEAN|The property is a boolean value.|
+|<a id="member-NONE"></a>`NONE`|The property has no type.|
+|<a id="member-STRING"></a>`STRING`|The property is a string value.|
+|<a id="member-DATE_TIME"></a>`DATE_TIME`|The property is a date time value.|
+|<a id="member-NUMBER"></a>`NUMBER`|The property is an integer number.|
+|<a id="member-BOOLEAN"></a>`BOOLEAN`|The property is a boolean value.|
 
 ### See Also
 

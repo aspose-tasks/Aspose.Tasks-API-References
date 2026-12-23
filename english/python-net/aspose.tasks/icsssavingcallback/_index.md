@@ -3,7 +3,7 @@ title: ICssSavingCallback
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 490
+weight: 540
 url: /python-net/aspose.tasks/icsssavingcallback/
 ---
 
@@ -11,11 +11,10 @@ url: /python-net/aspose.tasks/icsssavingcallback/
 
 Represents a callback that is called to create resource to store CSS.
 
-The ICssSavingCallback type exposes the following members:
 ## Methods
 | Name | Description |
 | :- | :- |
-|css_saving(args)|The method to be called while saving of CSS.|
+|<a id="member-css_saving"></a><a id="member-css_saving-f6cf88c5dd9006c226a9"></a>[`css_saving(args)`](/tasks/python-net/aspose.tasks/icsssavingcallback/css_saving/)|The method to be called while saving of CSS.|
 
 ### See Also
 

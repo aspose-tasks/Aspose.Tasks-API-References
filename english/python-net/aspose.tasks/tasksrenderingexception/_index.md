@@ -3,7 +3,7 @@ title: TasksRenderingException
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 1270
+weight: 1400
 url: /python-net/aspose.tasks/tasksrenderingexception/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.tasks/tasksrenderingexception/
 
 Represents the exception that can occur when rendering a project's view to a graphical format.
 
-The TasksRenderingException type exposes the following members:
+**Inheritance:** [aspose.tasks.TasksException](/tasks/python-net/aspose.tasks/tasksexception/)
 
 ### See Also
 

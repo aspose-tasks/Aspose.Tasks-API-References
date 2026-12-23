@@ -14,9 +14,9 @@ Defines the possible values of leveling order.
 ## Members
 | Member name | Description |
 | :- | :- |
-|STANDARD|The following properties are taken into account: predecessor relationships, total slack (a task with higher total slack is delayed first), start date, priority.<br/>            This is the default value.|
-|ID_ONLY|Tasks are delayed in Id ascending order.|
-|PRIORITY_THEN_STANDARD|The priority is considered first, then the same properties as in Standard.|
+|<a id="member-STANDARD"></a>`STANDARD`|The following properties are taken into account: predecessor relationships, total slack (a task with higher total slack is delayed first), start date, priority. This is the default value.|
+|<a id="member-ID_ONLY"></a>`ID_ONLY`|Tasks are delayed in Id ascending order.|
+|<a id="member-PRIORITY_THEN_STANDARD"></a>`PRIORITY_THEN_STANDARD`|The priority is considered first, then the same properties as in Standard.|
 
 ### See Also
 

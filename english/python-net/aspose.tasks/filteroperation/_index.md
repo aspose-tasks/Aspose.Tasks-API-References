@@ -3,7 +3,7 @@ title: FilterOperation
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2530
+weight: 2580
 url: /python-net/aspose.tasks/filteroperation/
 ---
 
@@ -14,9 +14,9 @@ Specifies how the criterion established with FieldName, FilterComparisonType, an
 ## Members
 | Member name | Description |
 | :- | :- |
-|UNDEFINED|Undefined.|
-|AND|AND operator.|
-|OR|OR operator.|
+|<a id="member-UNDEFINED"></a>`UNDEFINED`|Undefined.|
+|<a id="member-AND"></a>`AND`|AND operator.|
+|<a id="member-OR"></a>`OR`|OR operator.|
 
 ### See Also
 

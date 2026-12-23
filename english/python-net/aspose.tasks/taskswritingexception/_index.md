@@ -3,7 +3,7 @@ title: TasksWritingException
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 1280
+weight: 1410
 url: /python-net/aspose.tasks/taskswritingexception/
 ---
 
@@ -11,12 +11,13 @@ url: /python-net/aspose.tasks/taskswritingexception/
 
 Represents the standard internal writing exception type.
 
-The TasksWritingException type exposes the following members:
+**Inheritance:** [aspose.tasks.TasksLoggedException](/tasks/python-net/aspose.tasks/tasksloggedexception/)
+
 ## Properties
 | Name | Description |
 | :- | :- |
-|operation|Gets the exception operation information.|
-|log_text|Gets the exception logging information.|
+|[`log_text`](/tasks/python-net/aspose.tasks/tasksloggedexception/log_text/)|Gets the exception logging information. (Inherited from [TasksLoggedException](/tasks/python-net/aspose.tasks/tasksloggedexception/))|
+|[`operation`](/tasks/python-net/aspose.tasks/tasksloggedexception/operation/)|Gets the exception operation information. (Inherited from [TasksLoggedException](/tasks/python-net/aspose.tasks/tasksloggedexception/))|
 
 ### See Also
 

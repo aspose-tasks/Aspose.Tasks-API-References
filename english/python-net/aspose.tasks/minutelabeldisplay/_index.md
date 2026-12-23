@@ -3,7 +3,7 @@ title: MinuteLabelDisplay
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2630
+weight: 2680
 url: /python-net/aspose.tasks/minutelabeldisplay/
 ---
 
@@ -14,9 +14,9 @@ Specifies how the minute label displays.
 ## Members
 | Member name | Description |
 | :- | :- |
-|M|Sets the Minutes list in MS Project as m.|
-|MIN|Sets the Minutes list in MS Project as min.|
-|MINUTE|Sets the Minutes list in MS Project as minute.|
+|<a id="member-M"></a>`M`|Sets the Minutes list in MS Project as m.|
+|<a id="member-MIN"></a>`MIN`|Sets the Minutes list in MS Project as min.|
+|<a id="member-MINUTE"></a>`MINUTE`|Sets the Minutes list in MS Project as minute.|
 
 ### See Also
 

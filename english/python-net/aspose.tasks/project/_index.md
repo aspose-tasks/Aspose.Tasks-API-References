@@ -3,7 +3,7 @@ title: Project
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 840
+weight: 950
 url: /python-net/aspose.tasks/project/
 ---
 
@@ -11,183 +11,221 @@ url: /python-net/aspose.tasks/project/
 
 Represents a project.
 
-The Project type exposes the following members:
 ## Constructors
 | Name | Description |
 | :- | :- |
-|Project()|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class.|
-|Project(project_template, protection_password)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from a password protected template (existent mpp or mpt file).|
-|Project(project_template)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from a password protected template (existent mpp or mpt file).|
-|Project(stream, options)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from the Stream<br/>            with the specified instance of the [PrimaveraReadOptions](/tasks/python-net/aspose.tasks/primaverareadoptions/) class.|
-|Project(stream)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from the Stream<br/>            with the specified instance of the [PrimaveraReadOptions](/tasks/python-net/aspose.tasks/primaverareadoptions/) class.|
-|Project(project_template, options)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from a template (existent MPP or MPT file) <br/>            with the specified instance of the [PrimaveraReadOptions](/tasks/python-net/aspose.tasks/primaverareadoptions/) class.|
-|Project(settings)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class to read data from a database which is specified by the instance of the [DbSettings](/tasks/python-net/aspose.tasks.connectivity/dbsettings/) class.|
-|Project(stream, protection_password)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from a template(existent mpp or mpt file).|
-|Project(project_template, options)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from a template (existent mpp or mpt file)<br/>            with the specified instance of the [LoadOptions](/tasks/python-net/aspose.tasks/loadoptions/) class.|
-|Project(stream, options)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from the Stream<br/>            with the specified instance of the [LoadOptions](/tasks/python-net/aspose.tasks/loadoptions/) class.|
+|<a id="member-__init__"></a><a id="member-__init__-d41384d70e3c80a1ed07"></a>[`Project()`](/tasks/python-net/aspose.tasks/project/__init__/#member-__init__-d41384d70e3c80a1ed07)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class.|
+|<a id="member-__init__-e064d6b5d8ddd161cade"></a>[`Project(settings)`](/tasks/python-net/aspose.tasks/project/__init__/#member-__init__-e064d6b5d8ddd161cade)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class to read data from a database which is specified by the instance of the [DbSettings](/tasks/python-net/aspose.tasks.connectivity/dbsettings/) class.|
+|<a id="member-__init__-0fa4c229348edf8e8d3b"></a>[`Project(stream)`](/tasks/python-net/aspose.tasks/project/__init__/#member-__init__-0fa4c229348edf8e8d3b)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from a stream.|
+|<a id="member-__init__-e7a94fe90ceb7ee63e6c"></a>[`Project(stream, options)`](/tasks/python-net/aspose.tasks/project/__init__/#member-__init__-e7a94fe90ceb7ee63e6c)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from the Stream with the specified instance of the [LoadOptions](/tasks/python-net/aspose.tasks/loadoptions/) class.|
+|<a id="member-__init__-3f3ebf1e0d68cfaf0984"></a>[`Project(stream, parse_error_handler)`](/tasks/python-net/aspose.tasks/project/__init__/#member-__init__-3f3ebf1e0d68cfaf0984)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from a template(existent mpp or mpt file).|
+|<a id="member-__init__-73713fe9deabd410f2a1"></a>[`Project(stream, options)`](/tasks/python-net/aspose.tasks/project/__init__/#member-__init__-73713fe9deabd410f2a1)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from the Stream with the specified instance of the [PrimaveraReadOptions](/tasks/python-net/aspose.tasks/primaverareadoptions/) class.|
+|<a id="member-__init__-9c135ab93420f6b1eed5"></a>[`Project(stream, protection_password)`](/tasks/python-net/aspose.tasks/project/__init__/#member-__init__-9c135ab93420f6b1eed5)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from a template(existent mpp or mpt file).|
+|<a id="member-__init__-37471b16d3069869afbd"></a>[`Project(reader)`](/tasks/python-net/aspose.tasks/project/__init__/#member-__init__-37471b16d3069869afbd)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from a StreamReader instance.|
+|<a id="member-__init__-5f957a95da448521c8a9"></a>[`Project(project_template)`](/tasks/python-net/aspose.tasks/project/__init__/#member-__init__-5f957a95da448521c8a9)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from a template (existent mpp or mpt file).|
+|<a id="member-__init__-0766e3ce94c99a66d1ff"></a>[`Project(project_template, options)`](/tasks/python-net/aspose.tasks/project/__init__/#member-__init__-0766e3ce94c99a66d1ff)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from a template (existent mpp or mpt file) with the specified instance of the [LoadOptions](/tasks/python-net/aspose.tasks/loadoptions/) class.|
+|<a id="member-__init__-7bec7aae4345b2c5ea6b"></a>[`Project(project_template, parse_error_handler)`](/tasks/python-net/aspose.tasks/project/__init__/#member-__init__-7bec7aae4345b2c5ea6b)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from a template (existent mpp or mpt file).|
+|<a id="member-__init__-dc3fe79ba912536fd415"></a>[`Project(project_template, options)`](/tasks/python-net/aspose.tasks/project/__init__/#member-__init__-dc3fe79ba912536fd415)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from a template (existent MPP or MPT file) with the specified instance of the [PrimaveraReadOptions](/tasks/python-net/aspose.tasks/primaverareadoptions/) class.|
+|<a id="member-__init__-acd005f9150f57884796"></a>[`Project(project_template, protection_password)`](/tasks/python-net/aspose.tasks/project/__init__/#member-__init__-acd005f9150f57884796)|Initializes a new instance of the [Project](/tasks/python-net/aspose.tasks/project/) class from a password protected template (existent mpp or mpt file).|
+## Indexers
+| Name | Description |
+| :- | :- |
+|<a id="member-__getitem__"></a><a id="member-__getitem__-524ca8d37b849dc184f5"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-524ca8d37b849dc184f5)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-81a4a328b5eb298820ee"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-81a4a328b5eb298820ee)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-cc64169569dc9cf72aba"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-cc64169569dc9cf72aba)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-2fc0e9ba2ef6e34cd6f1"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-2fc0e9ba2ef6e34cd6f1)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-390dd65e59b8f4600d79"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-390dd65e59b8f4600d79)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-ccb8789523274a4f8c7b"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-ccb8789523274a4f8c7b)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-69ab350ab4acbc61a9de"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-69ab350ab4acbc61a9de)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-2673cb2807f3b5c7be73"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-2673cb2807f3b5c7be73)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-13fd3d2deeb372410dc3"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-13fd3d2deeb372410dc3)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-b641abcc60a0dc6ed903"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-b641abcc60a0dc6ed903)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-8a049fc5c4d1eb0c9b51"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-8a049fc5c4d1eb0c9b51)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-86a6f24c069f6b2cc5b8"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-86a6f24c069f6b2cc5b8)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-a4680f8c26b3aa13c316"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-a4680f8c26b3aa13c316)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-79808e45daf254e589c4"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-79808e45daf254e589c4)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-7933e007b1e54511c946"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-7933e007b1e54511c946)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-c2f72434dfa0bc6e8816"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-c2f72434dfa0bc6e8816)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-f66e47b92661b1b5940c"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-f66e47b92661b1b5940c)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__getitem__-9667cdb687144bc3081f"></a>[`__getitem__(key)`](/tasks/python-net/aspose.tasks/project/__getitem__/#member-__getitem__-9667cdb687144bc3081f)|Returns the value to which the property is mapped in this container.|
+|<a id="member-__setitem__"></a><a id="member-__setitem__-4463baa094bb72d7f631"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-4463baa094bb72d7f631)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-6c7195d30efac1af9470"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-6c7195d30efac1af9470)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-0f3e93cf85e23fd6d0eb"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-0f3e93cf85e23fd6d0eb)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-81ab1a4bdfc3d1b0dd94"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-81ab1a4bdfc3d1b0dd94)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-c116b2f708589b16994b"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-c116b2f708589b16994b)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-cfcd2b1186aeca9ff2a6"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-cfcd2b1186aeca9ff2a6)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-ccef16af2bfe06b08ab3"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-ccef16af2bfe06b08ab3)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-b8ce86e9de4fc054e966"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-b8ce86e9de4fc054e966)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-b8b39a5262d2a77b36d3"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-b8b39a5262d2a77b36d3)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-b3134e8069cb8f7947bf"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-b3134e8069cb8f7947bf)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-ea7dede5cd72d492affd"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-ea7dede5cd72d492affd)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-637ac7de4cbcddde0509"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-637ac7de4cbcddde0509)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-c796a34cc2cea6fd987d"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-c796a34cc2cea6fd987d)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-4dc51296d35ed9cfa5f1"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-4dc51296d35ed9cfa5f1)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-1176b463de425f156a96"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-1176b463de425f156a96)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-7d1da6547efe717d2ac6"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-7d1da6547efe717d2ac6)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-845fc4feccb12736634d"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-845fc4feccb12736634d)|Maps the specified property to the specified value in this container.|
+|<a id="member-__setitem__-b8b45089cb964acc5453"></a>[`__setitem__(key, val)`](/tasks/python-net/aspose.tasks/project/__setitem__/#member-__setitem__-b8b45089cb964acc5453)|Maps the specified property to the specified value in this container.|
 ## Properties
 | Name | Description |
 | :- | :- |
-|actuals_in_sync|Gets or sets a value indicating whether ActualsInSync is set or not.|
-|admin_project|Gets or sets a value indicating whether AdminProject is set or not.|
-|are_editable_actual_costs|Gets or sets a value indicating whether AreEditableActualCosts is set or not.|
-|author|Gets or sets a value of Author.|
-|auto_add_new_resources_and_tasks|Gets or sets a value indicating whether AutoAddNewResourcesAndTasks is set or not.|
-|autolink|Gets or sets a value indicating whether Autolink is set or not.|
-|baseline_for_earned_value|Gets or sets a value of BaselineForEarnedValue.|
-|calendar|Gets or sets a value of Calendar.|
-|category|Gets or sets a value of Category.|
-|comments|Gets or sets a value of Comments.|
-|company|Gets or sets a value of Company.|
-|creation_date|Gets or sets a value of CreationDate.|
-|critical_slack_limit|Tasks are considered critical by MS Project if total slack is less or equal to this number of days.|
-|currency_code|Gets or sets a value of CurrencyCode.|
-|currency_digits|Gets or sets a value of CurrencyDigits.|
-|currency_symbol|Gets or sets a value of CurrencySymbol.|
-|currency_symbol_position|Gets or sets a value of CurrencySymbolPosition.|
-|current_date|Gets or sets a value of CurrentDate.|
-|date_format|Gets or sets a value of DateFormat.|
-|custom_date_format|Gets or sets a value of CustomDateFormat.|
-|days_per_month|Gets or sets a value of DaysPerMonth.|
-|default_finish_time|Gets or sets a value of DefaultFinishTime.|
-|default_fixed_cost_accrual|Gets or sets a value of DefaultFixedCostAccrual.|
-|default_overtime_rate|Gets or sets a value of DefaultOvertimeRate.|
-|default_standard_rate|Gets or sets a value of DefaultStandardRate.|
-|default_start_time|Gets or sets a value of DefaultStartTime.|
-|default_task_ev_method|Gets or sets a value of DefaultTaskEVMethod.|
-|default_task_type|Gets or sets a value of DefaultTaskType.|
-|duration_format|Gets or sets a value of DurationFormat.|
-|earned_value_method|Gets or sets a value of EarnedValueMethod.|
-|extended_creation_date|Gets or sets a value of ExtendedCreationDate.|
-|finish_date|Gets or sets a value of FinishDate.|
-|fiscal_year_start|Gets or sets a value indicating whether FiscalYearStart is set or not.|
-|fy_start_date|Gets or sets a value of FyStartDate.|
-|honor_constraints|Gets or sets a value indicating whether HonorConstraints is set or not.|
-|hyperlink_base|Gets or sets a value of HyperlinkBase.|
-|inserted_projects_like_summary|Gets or sets a value indicating whether InsertedProjectsLikeSummary is set or not.|
-|keep_task_on_nearest_working_time_when_made_auto_scheduled|Gets or sets a value indicating whether KeepTaskOnNearestWorkingTimeWhenMadeAutoScheduled is set or not.|
-|keywords|Gets or sets a value of Keywords.|
-|last_author|Gets or sets a value of LastAuthor.|
-|last_printed|Gets or sets a value of LastPrinted.|
-|last_saved|Gets or sets a value of LastSaved.|
-|manager|Gets or sets a value of Manager.|
-|microsoft_project_server_url|Gets or sets a value indicating whether MicrosoftProjectServerURL is set or not.|
-|minutes_per_day|Gets or sets a value of MinutesPerDay.|
-|minutes_per_week|Gets or sets a value of MinutesPerWeek.|
-|move_completed_ends_back|Gets or sets a value indicating whether MoveCompletedEndsBack is set or not.|
-|move_completed_ends_forward|Gets or sets a value indicating whether MoveCompletedEndsForward is set or not.|
-|move_remaining_starts_back|Gets or sets a value indicating whether MoveRemainingStartsBack is set or not.|
-|move_remaining_starts_forward|Gets or sets a value indicating whether MoveRemainingStartsForward is set or not.|
-|multiple_critical_paths|Gets or sets a value indicating whether MultipleCriticalPaths is set or not.|
-|name|Gets or sets a value of Name.|
-|new_tasks_are_manual|Gets or sets a value indicating whether NewTasksAreManual is set or not.|
-|new_tasks_effort_driven|Gets or sets a value indicating whether NewTasksEffortDriven is set or not.|
-|new_tasks_estimated|Gets or sets a value indicating whether NewTasksEstimated is set or not.|
-|new_task_start_date|Gets or sets a value of NewTaskStartDate.|
-|project_externally_edited|Gets or sets a value indicating whether ProjectExternallyEdited is set or not.|
-|remove_file_properties|Gets or sets a value indicating whether RemoveFileProperties is set or not.|
-|revision|Gets or sets a value of Revision.|
-|save_version|Gets or sets a value of SaveVersion.|
-|schedule_from_start|Gets or sets a value indicating whether ScheduleFromStart is set or not.|
-|show_project_summary_task|Gets or sets a value indicating whether ShowProjectSummaryTask is set or not.|
-|splits_in_progress_tasks|Gets or sets a value indicating whether SplitsInProgressTasks is set or not.|
-|spread_actual_cost|Gets or sets a value indicating whether SpreadActualCost is set or not.|
-|spread_percent_complete|Gets or sets a value indicating whether SpreadPercentComplete is set or not.|
-|start_date|Gets or sets a value of StartDate.|
-|status_date|Gets or sets a value of StatusDate.|
-|subject|Gets or sets a value of Subject.|
-|task_updates_resource|Gets or sets a value indicating whether TaskUpdatesResource is set or not.|
-|template|Gets or sets a value of Template.|
-|timescale_finish|Gets or sets a value of TimescaleFinish.|
-|timescale_start|Gets or sets a value of TimescaleStart.|
-|title|Gets or sets a value of Title.|
-|uid|Gets or sets a value of Uid.|
-|update_manually_scheduled_tasks_when_editing_links|Gets or sets a value indicating whether UpdateManuallyScheduledTasksWhenEditingLinks is set or not.|
-|week_start_day|Gets or sets a value of WeekStartDay.|
-|work_format|Gets or sets a value of WorkFormat.|
-|guid|Gets or sets a value of Guid.|
-|auto_calculate_assignment_costs|Gets or sets whether assignment cost and remaining cost should be auto calculated using assignment's work and resource rates.|
-|default_view|Gets or sets default view of the project.|
-|vba_project|Gets an instance of [vba_project](/tasks/python-net/aspose.tasks/project/) class.|
-|display_options|Gets an instance of the [ProjectDisplayOptions](/tasks/python-net/aspose.tasks/projectdisplayoptions/) class.|
-|calculation_mode|Gets or sets calculation mode of a project.<br/>            Can be one of the values of [calculation_mode](/tasks/python-net/aspose.tasks/project/) enumeration.|
-|root_task|Gets the root of the tree of tasks.|
-|task_links|Gets [TaskLinkCollection](/tasks/python-net/aspose.tasks/tasklinkcollection/) object.|
-|calendars|Gets [CalendarCollection](/tasks/python-net/aspose.tasks/calendarcollection/) object of this Project instance.|
-|resources|Gets ResourceCollection object.|
-|outline_codes|Gets OutlineCodeDefinitionCollection object.<br/>            The collection of outline code definitions associated with a project.|
-|resource_assignments|Gets ResourceAssignmentCollection object.|
-|default_week_working_days|Gets the instance of [WeekDayCollection](/tasks/python-net/aspose.tasks/weekdaycollection/) class which represents a collection of project default week working days and working times.|
-|built_in_props|Gets project's built-in properties collection.|
-|custom_props|Gets project's custom properties collection.|
-|extended_attributes|Gets ExtendedAttributeDefinitionCollection object.<br/>            The collection of extended attribute (custom fields) definitions associated with a project.|
-|critical_path|Gets a collection which contains a list of Critical tasks which comprise Critical Path of this project.|
-|task_filters|Gets all the task-based filter definitions. <br/>            TaskFilters is a collection of [Filter](/tasks/python-net/aspose.tasks/filter/) objects.|
-|resource_filters|Gets all the resource-based filter definitions. <br/>            ResourceFilters is a collection of [Filter](/tasks/python-net/aspose.tasks/filter/) objects.|
-|views|Gets a list of [View](/tasks/python-net/aspose.tasks/view/) objects.|
-|tables|Gets a list of [Table](/tasks/python-net/aspose.tasks/table/) objects.|
-|task_groups|Gets all the task-based group definitions. <br/>            TaskGroups is a collection of [Group](/tasks/python-net/aspose.tasks/group/) objects.|
-|resource_groups|Gets all of the resource-based group definitions. <br/>            ResourceGroups is a collection of [Group](/tasks/python-net/aspose.tasks/group/) objects.|
-|wbs_code_definition|Gets or sets WBS Code Definition for the project.|
-|ole_objects|Gets a collection containing the instances of the [OleObject](/tasks/python-net/aspose.tasks/oleobject/) class which are linked or embedded to this project file.|
-|primavera_properties|Gets an object containing Primavera-specific properties for a project read from Primavera file.|
-|globalization_settings|Gets or sets globalization (language-specific) settings of the project.|
+|<a id="member-actuals_in_sync"></a><a id="member-actuals_in_sync-191ec1b100ed4ccaaae7"></a>[`actuals_in_sync`](/tasks/python-net/aspose.tasks/project/actuals_in_sync/)|Gets or sets a value indicating whether ActualsInSync is set or not.|
+|<a id="member-admin_project"></a><a id="member-admin_project-b38bb833d4f57cb16411"></a>[`admin_project`](/tasks/python-net/aspose.tasks/project/admin_project/)|Gets or sets a value indicating whether AdminProject is set or not.|
+|<a id="member-are_editable_actual_costs"></a><a id="member-are_editable_actual_costs-5f3778a3688eb2fcdc7a"></a>[`are_editable_actual_costs`](/tasks/python-net/aspose.tasks/project/are_editable_actual_costs/)|Gets or sets a value indicating whether AreEditableActualCosts is set or not.|
+|<a id="member-author"></a><a id="member-author-c5919d453a3ae054e408"></a>[`author`](/tasks/python-net/aspose.tasks/project/author/)|Gets or sets a value of Author.|
+|<a id="member-auto_add_new_resources_and_tasks"></a><a id="member-auto_add_new_resources_and_tasks-e77b8c74085458be1a62"></a>[`auto_add_new_resources_and_tasks`](/tasks/python-net/aspose.tasks/project/auto_add_new_resources_and_tasks/)|Gets or sets a value indicating whether AutoAddNewResourcesAndTasks is set or not.|
+|<a id="member-auto_calculate_assignment_costs"></a><a id="member-auto_calculate_assignment_costs-80f6782c6e9d043c1737"></a>[`auto_calculate_assignment_costs`](/tasks/python-net/aspose.tasks/project/auto_calculate_assignment_costs/)|Gets or sets whether assignment cost and remaining cost should be auto calculated using assignment's work and resource rates.|
+|<a id="member-autolink"></a><a id="member-autolink-d3012a1837442d5b3c1d"></a>[`autolink`](/tasks/python-net/aspose.tasks/project/autolink/)|Gets or sets a value indicating whether Autolink is set or not.|
+|<a id="member-baseline_for_earned_value"></a><a id="member-baseline_for_earned_value-6fe517145cecb540e859"></a>[`baseline_for_earned_value`](/tasks/python-net/aspose.tasks/project/baseline_for_earned_value/)|Gets or sets a value of BaselineForEarnedValue.|
+|<a id="member-built_in_props"></a><a id="member-built_in_props-39dfcb6e652892e1cef5"></a>[`built_in_props`](/tasks/python-net/aspose.tasks/project/built_in_props/)|Gets project's built-in properties collection.|
+|<a id="member-calculation_mode"></a><a id="member-calculation_mode-6b8255e19220cda46783"></a>[`calculation_mode`](/tasks/python-net/aspose.tasks/project/calculation_mode/)|Gets or sets calculation mode of a project. Can be one of the values of [aspose.tasks.Project.calculation\_mode](/tasks/python-net/aspose.tasks/project/calculation_mode/#member-calculation_mode-6b8255e19220cda46783) enumeration.|
+|<a id="member-calendar"></a><a id="member-calendar-44b0a4279a43b806ac86"></a>[`calendar`](/tasks/python-net/aspose.tasks/project/calendar/)|Gets or sets a value of Calendar.|
+|<a id="member-calendars"></a><a id="member-calendars-abea26d284cfcdd27ec9"></a>[`calendars`](/tasks/python-net/aspose.tasks/project/calendars/)|Gets [CalendarCollection](/tasks/python-net/aspose.tasks/calendarcollection/) object of this Project instance.|
+|<a id="member-category"></a><a id="member-category-4a7eec1b3aa18fe6c382"></a>[`category`](/tasks/python-net/aspose.tasks/project/category/)|Gets or sets a value of Category.|
+|<a id="member-comments"></a><a id="member-comments-662228b019e5fda8a499"></a>[`comments`](/tasks/python-net/aspose.tasks/project/comments/)|Gets or sets a value of Comments.|
+|<a id="member-company"></a><a id="member-company-da4ff597ad20b041827c"></a>[`company`](/tasks/python-net/aspose.tasks/project/company/)|Gets or sets a value of Company.|
+|<a id="member-creation_date"></a><a id="member-creation_date-e1b9f6f04a83e6173ae0"></a>[`creation_date`](/tasks/python-net/aspose.tasks/project/creation_date/)|Gets or sets a value of CreationDate.|
+|<a id="member-critical_path"></a><a id="member-critical_path-412a0b2cdcf729fad57c"></a>[`critical_path`](/tasks/python-net/aspose.tasks/project/critical_path/)|Gets a collection which contains a list of Critical tasks which comprise Critical Path of this project. This is an O(n) operation, where n is the number of tasks in the project.|
+|<a id="member-critical_slack_limit"></a><a id="member-critical_slack_limit-d4456c8ff1f024ecce91"></a>[`critical_slack_limit`](/tasks/python-net/aspose.tasks/project/critical_slack_limit/)|Tasks are considered critical by MS Project if total slack is less or equal to this number of days.|
+|<a id="member-currency_code"></a><a id="member-currency_code-fd3cc22b7d062b0df6ae"></a>[`currency_code`](/tasks/python-net/aspose.tasks/project/currency_code/)|Gets or sets a value of CurrencyCode.|
+|<a id="member-currency_digits"></a><a id="member-currency_digits-5af8dae86f2314458aa3"></a>[`currency_digits`](/tasks/python-net/aspose.tasks/project/currency_digits/)|Gets or sets a value of CurrencyDigits.|
+|<a id="member-currency_symbol"></a><a id="member-currency_symbol-a33b2cd653ced005f9bc"></a>[`currency_symbol`](/tasks/python-net/aspose.tasks/project/currency_symbol/)|Gets or sets a value of CurrencySymbol.|
+|<a id="member-currency_symbol_position"></a><a id="member-currency_symbol_position-9ba43bf36ddc75413098"></a>[`currency_symbol_position`](/tasks/python-net/aspose.tasks/project/currency_symbol_position/)|Gets or sets a value of CurrencySymbolPosition.|
+|<a id="member-current_date"></a><a id="member-current_date-7c8b166c6a99cd2f7df4"></a>[`current_date`](/tasks/python-net/aspose.tasks/project/current_date/)|Gets or sets a value of CurrentDate.|
+|<a id="member-custom_date_format"></a><a id="member-custom_date_format-31d96ef0e8f35a357588"></a>[`custom_date_format`](/tasks/python-net/aspose.tasks/project/custom_date_format/)|Gets or sets a value of CustomDateFormat.|
+|<a id="member-custom_props"></a><a id="member-custom_props-ebfea57e31188e62d540"></a>[`custom_props`](/tasks/python-net/aspose.tasks/project/custom_props/)|Gets project's custom properties collection.|
+|<a id="member-date_format"></a><a id="member-date_format-3c6fd5f47dac8c4b41ea"></a>[`date_format`](/tasks/python-net/aspose.tasks/project/date_format/)|Gets or sets a value of DateFormat.|
+|<a id="member-days_per_month"></a><a id="member-days_per_month-655892561c9b12a911cd"></a>[`days_per_month`](/tasks/python-net/aspose.tasks/project/days_per_month/)|Gets or sets a value of DaysPerMonth.|
+|<a id="member-default_finish_time"></a><a id="member-default_finish_time-c5da0ef955808bfd75ad"></a>[`default_finish_time`](/tasks/python-net/aspose.tasks/project/default_finish_time/)|Gets or sets a value of DefaultFinishTime.|
+|<a id="member-default_fixed_cost_accrual"></a><a id="member-default_fixed_cost_accrual-8a2fd95089917a90e7e4"></a>[`default_fixed_cost_accrual`](/tasks/python-net/aspose.tasks/project/default_fixed_cost_accrual/)|Gets or sets a value of DefaultFixedCostAccrual.|
+|<a id="member-default_overtime_rate"></a><a id="member-default_overtime_rate-bebe27ac0755ddd84776"></a>[`default_overtime_rate`](/tasks/python-net/aspose.tasks/project/default_overtime_rate/)|Gets or sets a value of DefaultOvertimeRate.|
+|<a id="member-default_standard_rate"></a><a id="member-default_standard_rate-2df84b4d26e97fba9b3d"></a>[`default_standard_rate`](/tasks/python-net/aspose.tasks/project/default_standard_rate/)|Gets or sets a value of DefaultStandardRate.|
+|<a id="member-default_start_time"></a><a id="member-default_start_time-c07aca5632805d16387d"></a>[`default_start_time`](/tasks/python-net/aspose.tasks/project/default_start_time/)|Gets or sets a value of DefaultStartTime.|
+|<a id="member-default_task_ev_method"></a><a id="member-default_task_ev_method-2337afaa94ea2eec802b"></a>[`default_task_ev_method`](/tasks/python-net/aspose.tasks/project/default_task_ev_method/)|Gets or sets a value of DefaultTaskEVMethod.|
+|<a id="member-default_task_type"></a><a id="member-default_task_type-629dace30c18d8e32c96"></a>[`default_task_type`](/tasks/python-net/aspose.tasks/project/default_task_type/)|Gets or sets a value of DefaultTaskType.|
+|<a id="member-default_view"></a><a id="member-default_view-04ef5f1575ff87ca9aa2"></a>[`default_view`](/tasks/python-net/aspose.tasks/project/default_view/)|Gets or sets default view of the project.|
+|<a id="member-default_week_working_days"></a><a id="member-default_week_working_days-277dfe92859f73543679"></a>[`default_week_working_days`](/tasks/python-net/aspose.tasks/project/default_week_working_days/)|Gets the instance of [WeekDayCollection](/tasks/python-net/aspose.tasks/weekdaycollection/) class which represents a collection of project default week working days and working times.|
+|<a id="member-display_options"></a><a id="member-display_options-400a972ad507c0f01d17"></a>[`display_options`](/tasks/python-net/aspose.tasks/project/display_options/)|Gets an instance of the [ProjectDisplayOptions](/tasks/python-net/aspose.tasks/projectdisplayoptions/) class.|
+|<a id="member-duration_format"></a><a id="member-duration_format-22b50e7bac2e96586818"></a>[`duration_format`](/tasks/python-net/aspose.tasks/project/duration_format/)|Gets or sets a value of DurationFormat.|
+|<a id="member-earned_value_method"></a><a id="member-earned_value_method-20154947c5c17597daf5"></a>[`earned_value_method`](/tasks/python-net/aspose.tasks/project/earned_value_method/)|Gets or sets a value of EarnedValueMethod.|
+|<a id="member-extended_attributes"></a><a id="member-extended_attributes-faf266d21bd9e03bc6eb"></a>[`extended_attributes`](/tasks/python-net/aspose.tasks/project/extended_attributes/)|Gets ExtendedAttributeDefinitionCollection object. The collection of extended attribute (custom fields) definitions associated with a project.|
+|<a id="member-extended_creation_date"></a><a id="member-extended_creation_date-f00ec28d4f5f2a87429d"></a>[`extended_creation_date`](/tasks/python-net/aspose.tasks/project/extended_creation_date/)|Gets or sets a value of ExtendedCreationDate.|
+|<a id="member-finish_date"></a><a id="member-finish_date-950298bc9d6cdaa60ed8"></a>[`finish_date`](/tasks/python-net/aspose.tasks/project/finish_date/)|Gets or sets a value of FinishDate.|
+|<a id="member-fiscal_year_start"></a><a id="member-fiscal_year_start-7fa1143e48f4f9e67490"></a>[`fiscal_year_start`](/tasks/python-net/aspose.tasks/project/fiscal_year_start/)|Gets or sets a value indicating whether FiscalYearStart is set or not.|
+|<a id="member-fy_start_date"></a><a id="member-fy_start_date-fd47ceda0c7480695345"></a>[`fy_start_date`](/tasks/python-net/aspose.tasks/project/fy_start_date/)|Gets or sets a value of FyStartDate.|
+|<a id="member-globalization_settings"></a><a id="member-globalization_settings-c748e1e5df454a183b6d"></a>[`globalization_settings`](/tasks/python-net/aspose.tasks/project/globalization_settings/)|Gets or sets globalization (language-specific) settings of the project.|
+|<a id="member-guid"></a><a id="member-guid-df582a57237fa52adad3"></a>[`guid`](/tasks/python-net/aspose.tasks/project/guid/)|Gets or sets a value of Guid.|
+|<a id="member-honor_constraints"></a><a id="member-honor_constraints-4d8385b2d5a250e830c5"></a>[`honor_constraints`](/tasks/python-net/aspose.tasks/project/honor_constraints/)|Gets or sets a value indicating whether HonorConstraints is set or not.|
+|<a id="member-hyperlink_base"></a><a id="member-hyperlink_base-0cbe471d51a79a4b1a70"></a>[`hyperlink_base`](/tasks/python-net/aspose.tasks/project/hyperlink_base/)|Gets or sets a value of HyperlinkBase.|
+|<a id="member-inserted_projects_like_summary"></a><a id="member-inserted_projects_like_summary-42781652f54df1df86a5"></a>[`inserted_projects_like_summary`](/tasks/python-net/aspose.tasks/project/inserted_projects_like_summary/)|Gets or sets a value indicating whether InsertedProjectsLikeSummary is set or not.|
+|<a id="member-keep_task_on_nearest_working_time_when_made_auto_scheduled"></a><a id="member-keep_task_on_nearest_working_time_when_made_auto_scheduled-0c80d8c09ab5ab6b167c"></a>[`keep_task_on_nearest_working_time_when_made_auto_scheduled`](/tasks/python-net/aspose.tasks/project/keep_task_on_nearest_working_time_when_made_auto_scheduled/)|Gets or sets a value indicating whether KeepTaskOnNearestWorkingTimeWhenMadeAutoScheduled is set or not.|
+|<a id="member-keywords"></a><a id="member-keywords-d2f4b9637cf318890be3"></a>[`keywords`](/tasks/python-net/aspose.tasks/project/keywords/)|Gets or sets a value of Keywords.|
+|<a id="member-last_author"></a><a id="member-last_author-f5c7721970bafb1f104f"></a>[`last_author`](/tasks/python-net/aspose.tasks/project/last_author/)|Gets or sets a value of LastAuthor.|
+|<a id="member-last_printed"></a><a id="member-last_printed-7946a54b61d057fff606"></a>[`last_printed`](/tasks/python-net/aspose.tasks/project/last_printed/)|Gets or sets a value of LastPrinted.|
+|<a id="member-last_saved"></a><a id="member-last_saved-ef17971ed44c6c52fde5"></a>[`last_saved`](/tasks/python-net/aspose.tasks/project/last_saved/)|Gets or sets a value of LastSaved.|
+|<a id="member-manager"></a><a id="member-manager-4114bb007e30e85e5c84"></a>[`manager`](/tasks/python-net/aspose.tasks/project/manager/)|Gets or sets a value of Manager.|
+|<a id="member-microsoft_project_server_url"></a><a id="member-microsoft_project_server_url-4f85c002e86650f8b7a7"></a>[`microsoft_project_server_url`](/tasks/python-net/aspose.tasks/project/microsoft_project_server_url/)|Gets or sets a value indicating whether MicrosoftProjectServerURL is set or not.|
+|<a id="member-minutes_per_day"></a><a id="member-minutes_per_day-339ab5d518295f00395b"></a>[`minutes_per_day`](/tasks/python-net/aspose.tasks/project/minutes_per_day/)|Gets or sets a value of MinutesPerDay.|
+|<a id="member-minutes_per_week"></a><a id="member-minutes_per_week-5b806f3763a1b2819de3"></a>[`minutes_per_week`](/tasks/python-net/aspose.tasks/project/minutes_per_week/)|Gets or sets a value of MinutesPerWeek.|
+|<a id="member-move_completed_ends_back"></a><a id="member-move_completed_ends_back-be090566372e379e7d48"></a>[`move_completed_ends_back`](/tasks/python-net/aspose.tasks/project/move_completed_ends_back/)|Gets or sets a value indicating whether MoveCompletedEndsBack is set or not.|
+|<a id="member-move_completed_ends_forward"></a><a id="member-move_completed_ends_forward-b65fcb9d24a5ac458a65"></a>[`move_completed_ends_forward`](/tasks/python-net/aspose.tasks/project/move_completed_ends_forward/)|Gets or sets a value indicating whether MoveCompletedEndsForward is set or not.|
+|<a id="member-move_remaining_starts_back"></a><a id="member-move_remaining_starts_back-cc56ca5712b0c43dc0a7"></a>[`move_remaining_starts_back`](/tasks/python-net/aspose.tasks/project/move_remaining_starts_back/)|Gets or sets a value indicating whether MoveRemainingStartsBack is set or not.|
+|<a id="member-move_remaining_starts_forward"></a><a id="member-move_remaining_starts_forward-9bc75b8c2e7ff1807c62"></a>[`move_remaining_starts_forward`](/tasks/python-net/aspose.tasks/project/move_remaining_starts_forward/)|Gets or sets a value indicating whether MoveRemainingStartsForward is set or not.|
+|<a id="member-multiple_critical_paths"></a><a id="member-multiple_critical_paths-83f8a33b2cfcb3c187c8"></a>[`multiple_critical_paths`](/tasks/python-net/aspose.tasks/project/multiple_critical_paths/)|Gets or sets a value indicating whether MultipleCriticalPaths is set or not.|
+|<a id="member-name"></a><a id="member-name-bafdcb63e67df2feed40"></a>[`name`](/tasks/python-net/aspose.tasks/project/name/)|Gets or sets a value of Name.|
+|<a id="member-new_task_start_date"></a><a id="member-new_task_start_date-a93799666ec4ab38275d"></a>[`new_task_start_date`](/tasks/python-net/aspose.tasks/project/new_task_start_date/)|Gets or sets a value of NewTaskStartDate.|
+|<a id="member-new_tasks_are_manual"></a><a id="member-new_tasks_are_manual-cc4198d38ff942df1a77"></a>[`new_tasks_are_manual`](/tasks/python-net/aspose.tasks/project/new_tasks_are_manual/)|Gets or sets a value indicating whether NewTasksAreManual is set or not.|
+|<a id="member-new_tasks_effort_driven"></a><a id="member-new_tasks_effort_driven-79c429fa585b0b3e9359"></a>[`new_tasks_effort_driven`](/tasks/python-net/aspose.tasks/project/new_tasks_effort_driven/)|Gets or sets a value indicating whether NewTasksEffortDriven is set or not.|
+|<a id="member-new_tasks_estimated"></a><a id="member-new_tasks_estimated-f13761e4935faac24536"></a>[`new_tasks_estimated`](/tasks/python-net/aspose.tasks/project/new_tasks_estimated/)|Gets or sets a value indicating whether NewTasksEstimated is set or not.|
+|<a id="member-ole_objects"></a><a id="member-ole_objects-70151a0e6ca3acd627ed"></a>[`ole_objects`](/tasks/python-net/aspose.tasks/project/ole_objects/)|Gets a collection containing the instances of the [OleObject](/tasks/python-net/aspose.tasks/oleobject/) class which are linked or embedded to this project file. Available for mpp file format only. This collection is read-only except for 'Clear' operation.|
+|<a id="member-outline_codes"></a><a id="member-outline_codes-680e973dce2e0338ea1b"></a>[`outline_codes`](/tasks/python-net/aspose.tasks/project/outline_codes/)|Gets OutlineCodeDefinitionCollection object. The collection of outline code definitions associated with a project.|
+|<a id="member-primavera_properties"></a><a id="member-primavera_properties-0efbd427640610b21486"></a>[`primavera_properties`](/tasks/python-net/aspose.tasks/project/primavera_properties/)|Gets an object containing Primavera-specific properties for a project read from Primavera file.|
+|<a id="member-project_externally_edited"></a><a id="member-project_externally_edited-35e8787fb27322fec6e5"></a>[`project_externally_edited`](/tasks/python-net/aspose.tasks/project/project_externally_edited/)|Gets or sets a value indicating whether ProjectExternallyEdited is set or not.|
+|<a id="member-remove_file_properties"></a><a id="member-remove_file_properties-45f16dcf8d6fad074921"></a>[`remove_file_properties`](/tasks/python-net/aspose.tasks/project/remove_file_properties/)|Gets or sets a value indicating whether RemoveFileProperties is set or not.|
+|<a id="member-resource_assignments"></a><a id="member-resource_assignments-972a41bc95abed1f3bd0"></a>[`resource_assignments`](/tasks/python-net/aspose.tasks/project/resource_assignments/)|Gets ResourceAssignmentCollection object.|
+|<a id="member-resource_filters"></a><a id="member-resource_filters-62dfa5b66a2f24d9d16a"></a>[`resource_filters`](/tasks/python-net/aspose.tasks/project/resource_filters/)|Gets all the resource-based filter definitions. ResourceFilters is a collection of [Filter](/tasks/python-net/aspose.tasks/filter/) objects.|
+|<a id="member-resource_groups"></a><a id="member-resource_groups-cb70a63a44cb774cf97f"></a>[`resource_groups`](/tasks/python-net/aspose.tasks/project/resource_groups/)|Gets all of the resource-based group definitions. ResourceGroups is a collection of [Group](/tasks/python-net/aspose.tasks/group/) objects.|
+|<a id="member-resources"></a><a id="member-resources-c868db70205c91f561a3"></a>[`resources`](/tasks/python-net/aspose.tasks/project/resources/)|Gets ResourceCollection object.|
+|<a id="member-revision"></a><a id="member-revision-a576ee38b96377ab2e25"></a>[`revision`](/tasks/python-net/aspose.tasks/project/revision/)|Gets or sets a value of Revision.|
+|<a id="member-root_task"></a><a id="member-root_task-2b5892ac35d3228195a0"></a>[`root_task`](/tasks/python-net/aspose.tasks/project/root_task/)|Gets the root of the tree of tasks.|
+|<a id="member-save_version"></a><a id="member-save_version-3d9f969b52da0970b5dc"></a>[`save_version`](/tasks/python-net/aspose.tasks/project/save_version/)|Gets or sets a value of SaveVersion.|
+|<a id="member-schedule_from_start"></a><a id="member-schedule_from_start-b20de78e6a29bb910156"></a>[`schedule_from_start`](/tasks/python-net/aspose.tasks/project/schedule_from_start/)|Gets or sets a value indicating whether ScheduleFromStart is set or not.|
+|<a id="member-show_project_summary_task"></a><a id="member-show_project_summary_task-37454cfeef9f86609adc"></a>[`show_project_summary_task`](/tasks/python-net/aspose.tasks/project/show_project_summary_task/)|Gets or sets a value indicating whether ShowProjectSummaryTask is set or not.|
+|<a id="member-splits_in_progress_tasks"></a><a id="member-splits_in_progress_tasks-6861f16b45bf645d7af5"></a>[`splits_in_progress_tasks`](/tasks/python-net/aspose.tasks/project/splits_in_progress_tasks/)|Gets or sets a value indicating whether SplitsInProgressTasks is set or not.|
+|<a id="member-spread_actual_cost"></a><a id="member-spread_actual_cost-ba36ac017ce3014722c8"></a>[`spread_actual_cost`](/tasks/python-net/aspose.tasks/project/spread_actual_cost/)|Gets or sets a value indicating whether SpreadActualCost is set or not.|
+|<a id="member-spread_percent_complete"></a><a id="member-spread_percent_complete-d6b56747382ad4e67f6e"></a>[`spread_percent_complete`](/tasks/python-net/aspose.tasks/project/spread_percent_complete/)|Gets or sets a value indicating whether SpreadPercentComplete is set or not.|
+|<a id="member-start_date"></a><a id="member-start_date-cb56167bd4df55e1effc"></a>[`start_date`](/tasks/python-net/aspose.tasks/project/start_date/)|Gets or sets a value of StartDate.|
+|<a id="member-status_date"></a><a id="member-status_date-08f6271acc99c09cb4d0"></a>[`status_date`](/tasks/python-net/aspose.tasks/project/status_date/)|Gets or sets a value of StatusDate.|
+|<a id="member-subject"></a><a id="member-subject-40a91e920e4be05929cd"></a>[`subject`](/tasks/python-net/aspose.tasks/project/subject/)|Gets or sets a value of Subject.|
+|<a id="member-tables"></a><a id="member-tables-3b656e43dede7186d087"></a>[`tables`](/tasks/python-net/aspose.tasks/project/tables/)|Gets a list of [Table](/tasks/python-net/aspose.tasks/table/) objects.|
+|<a id="member-task_filters"></a><a id="member-task_filters-5a8da9986b4a600cc715"></a>[`task_filters`](/tasks/python-net/aspose.tasks/project/task_filters/)|Gets all the task-based filter definitions. TaskFilters is a collection of [Filter](/tasks/python-net/aspose.tasks/filter/) objects.|
+|<a id="member-task_groups"></a><a id="member-task_groups-0ef8e182096aeb40298e"></a>[`task_groups`](/tasks/python-net/aspose.tasks/project/task_groups/)|Gets all the task-based group definitions. TaskGroups is a collection of [Group](/tasks/python-net/aspose.tasks/group/) objects.|
+|<a id="member-task_links"></a><a id="member-task_links-3f94334f5694563118f3"></a>[`task_links`](/tasks/python-net/aspose.tasks/project/task_links/)|Gets [TaskLinkCollection](/tasks/python-net/aspose.tasks/tasklinkcollection/) object.|
+|<a id="member-task_updates_resource"></a><a id="member-task_updates_resource-9ac170f6efcff19fc54a"></a>[`task_updates_resource`](/tasks/python-net/aspose.tasks/project/task_updates_resource/)|Gets or sets a value indicating whether TaskUpdatesResource is set or not.|
+|<a id="member-template"></a><a id="member-template-136fce2e6dd5a2641698"></a>[`template`](/tasks/python-net/aspose.tasks/project/template/)|Gets or sets a value of Template.|
+|<a id="member-timescale_finish"></a><a id="member-timescale_finish-dc89d98da5493bc51795"></a>[`timescale_finish`](/tasks/python-net/aspose.tasks/project/timescale_finish/)|Gets or sets a value of TimescaleFinish.|
+|<a id="member-timescale_start"></a><a id="member-timescale_start-ffa31486cee48a474118"></a>[`timescale_start`](/tasks/python-net/aspose.tasks/project/timescale_start/)|Gets or sets a value of TimescaleStart.|
+|<a id="member-title"></a><a id="member-title-5f8db6c14d8c35acf0d7"></a>[`title`](/tasks/python-net/aspose.tasks/project/title/)|Gets or sets a value of Title.|
+|<a id="member-uid"></a><a id="member-uid-97a6842f084bd935a4b1"></a>[`uid`](/tasks/python-net/aspose.tasks/project/uid/)|Gets or sets a value of Uid.|
+|<a id="member-update_manually_scheduled_tasks_when_editing_links"></a><a id="member-update_manually_scheduled_tasks_when_editing_links-384bde2c75e96c26c7ba"></a>[`update_manually_scheduled_tasks_when_editing_links`](/tasks/python-net/aspose.tasks/project/update_manually_scheduled_tasks_when_editing_links/)|Gets or sets a value indicating whether UpdateManuallyScheduledTasksWhenEditingLinks is set or not.|
+|<a id="member-vba_project"></a><a id="member-vba_project-d8d30ee26c9538b85060"></a>[`vba_project`](/tasks/python-net/aspose.tasks/project/vba_project/)|Gets an instance of [aspose.tasks.Project.vba\_project](/tasks/python-net/aspose.tasks/project/vba_project/#member-vba_project-d8d30ee26c9538b85060) class.|
+|<a id="member-views"></a><a id="member-views-f197dbda37acc37b19d9"></a>[`views`](/tasks/python-net/aspose.tasks/project/views/)|Gets a list of [View](/tasks/python-net/aspose.tasks/view/) objects.|
+|<a id="member-wbs_code_definition"></a><a id="member-wbs_code_definition-6d05636317d588691cab"></a>[`wbs_code_definition`](/tasks/python-net/aspose.tasks/project/wbs_code_definition/)|Gets or sets WBS Code Definition for the project.|
+|<a id="member-week_start_day"></a><a id="member-week_start_day-2c313e72e9aea0b69210"></a>[`week_start_day`](/tasks/python-net/aspose.tasks/project/week_start_day/)|Gets or sets a value of WeekStartDay.|
+|<a id="member-work_format"></a><a id="member-work_format-fe2fa1b3c406172b67d0"></a>[`work_format`](/tasks/python-net/aspose.tasks/project/work_format/)|Gets or sets a value of WorkFormat.|
 ## Methods
 | Name | Description |
 | :- | :- |
-|get_project_file_info(filename)|Read project file info from the file.|
-|get_project_file_info(stream)|Gets project file info from the stream.|
-|recalculate()|Recalculates Start and Finish of resources.|
-|recalculate(validate)|Reschedules all project tasks ids, outline levels, start/finish dates, sets early/late dates, calculates slacks, work and cost fields with optional validation.|
-|save(filename, options)|Saves the document to a file using the specified save options.|
-|save(filename, format)|Saves the project data to the file.|
-|save(filename)|Saves the document to a file using the specified save options.|
-|save(stream, options)|Saves the project to a stream using the specified save options.|
-|save(stream, format)|Saves the project data to the stream.|
-|save_report(stream)|Saves the project overview report to the stream.|
-|save_report(file_name)|Saves the project overview report to PDF file.|
-|save_report(stream, report_type)|Saves the project report of the specified type to the specified stream.|
-|save_report(file_name, report_type)|Saves the project report of the specified type in PDF format to the specified file path.|
-|save_as_template(file_name, options)|Saves the project as a template.|
-|save_as_template(file_name)|Saves the project as a template.|
-|save_as_template(stream)|Saves the project as a template to a specified stream.|
-|save_as_template(stream, options)|Saves the project as a template to a specified stream.|
-|get_page_count(save_options)|Returns page count for the project to be rendered using given [SaveOptions](/tasks/python-net/aspose.tasks.saving/saveoptions/).|
-|get_page_count()|Returns page count for the project to be rendered using given [SaveOptions](/tasks/python-net/aspose.tasks.saving/saveoptions/).|
-|get_page_count(scale)|Returns page count for the project to be rendered using given [Timescale](/tasks/python-net/aspose.tasks.visualization/timescale/).|
-|get_page_count(format)|Returns page count for the project to be rendered using default [Timescale](/tasks/python-net/aspose.tasks.visualization/timescale/)(Days) and given [PresentationFormat](/tasks/python-net/aspose.tasks.visualization/presentationformat/)|
-|get_page_count(format, scale)|Returns page count for the project to be rendered using given [Timescale](/tasks/python-net/aspose.tasks.visualization/timescale/) and [PresentationFormat](/tasks/python-net/aspose.tasks.visualization/presentationformat/).|
-|get_page_count(page_size, scale, start_date, end_date)|Returns page count for the project to be rendered using given [Timescale](/tasks/python-net/aspose.tasks.visualization/timescale/), [PresentationFormat](/tasks/python-net/aspose.tasks.visualization/presentationformat/) and date range.|
-|get_page_count(page_size, scale)|Returns page count for the project to be rendered using given [Timescale](/tasks/python-net/aspose.tasks.visualization/timescale/), [PresentationFormat](/tasks/python-net/aspose.tasks.visualization/presentationformat/) and date range.|
-|copy_to(another)|Copies project's main data and properties to another project.|
-|copy_to(another, options)|Copies project's main data and properties to another project.|
-|print()|Prints project to the default printer with default printer settings using the standard (no User Interface) print controller.|
-|print(options)|Prints project to the default printer with default printer settings and custom save options using the standard (no User Interface) print controller.|
-|print(printer_name)|Prints project to the specified printer with default printer settings using the standard (no User Interface) print controller.|
-|print(printer_settings)|Prints project according to the specified printer settings using the standard (no User Interface) print controller.|
-|print(printer_settings, document_name)|Prints project according to the specified printer settings using the standard (no User Interface) print controller.|
-|print(printer_settings, options)|Prints project according to the specified printer settings and custom save options using the standard (no User Interface) print controller.|
-|print(printer_settings, options, document_name)|Prints project according to the specified printer settings, custom save options and the specified document name using the standard (no User Interface) print controller.|
-|set_baseline(baseline_type)|Sets the baseline save time.|
-|set_baseline(baseline_type, task_collection)|  |
-|update_project_work_as_complete(complete_through, set_zero_or_hundred_percent_complete_only)|Updates all work as complete through a specified date for the entire project.|
-|update_project_work_as_complete(complete_through, set_zero_or_hundred_percent_complete_only, task_collection)|  |
-|reschedule_uncompleted_work_to_start_after(after)|Reschedules uncompleted project work to start after a specified date.|
-|reschedule_uncompleted_work_to_start_after(after, task_collection)|  |
-|renumber_wbs_code()|Renumber WBS code of all tasks.|
-|renumber_wbs_code(task_ids)|  |
-|get_duration(val)|Gets [Duration](/tasks/python-net/aspose.tasks/duration/) object with the specified number of units and default duration format which is defined in project's settings [None](/tasks/python-net/aspose.tasks/prj/).|
-|get_duration(val, time_unit)|Gets [Duration](/tasks/python-net/aspose.tasks/duration/) object with the specified number of [TimeUnitType](/tasks/python-net/aspose.tasks/timeunittype/) units.|
-|get_duration(time_span, time_unit)|Gets [Duration](/tasks/python-net/aspose.tasks/duration/) object with the specified datatime value and specified [TimeUnitType](/tasks/python-net/aspose.tasks/timeunittype/) value.|
-|select_all_child_tasks()|Recursively collects all child tasks of the root task.|
-|enumerate_all_child_tasks()|Recursively enumerates all project's tasks including root task.|
-|get_predecessors(task)|Returns a collection of task links which are predecessors of the specified task.|
-|recalculate_resource_start_finish()|Recalculates Start and Finish of resources.|
-|recalculate_resource_fields()|Recalculates Id, Start and Finish of resources.|
-|remove_invalid_resource_assignments()|Eliminates invalid resource assignments from the project resource assignments list.|
-|get_baseline_save_time(baseline_number)|Returns the baseline save time.|
-|set_baseline_save_time(baseline_number, value)|Sets the baseline save time.|
-|get_work(val)|Gets [Duration](/tasks/python-net/aspose.tasks/duration/) object with the specified float value and default work format.|
+|<a id="member-copy_to"></a><a id="member-copy_to-702cd01cf50fb1728020"></a>[`copy_to(another)`](/tasks/python-net/aspose.tasks/project/copy_to/#member-copy_to-702cd01cf50fb1728020)|Copies project's main data and properties to another project.|
+|<a id="member-copy_to-2346fb2549b8ef39e009"></a>[`copy_to(another, options)`](/tasks/python-net/aspose.tasks/project/copy_to/#member-copy_to-2346fb2549b8ef39e009)|Copies project's main data and properties to another project.|
+|<a id="member-enumerate_all_child_tasks"></a><a id="member-enumerate_all_child_tasks-84a230b893cb60d50a71"></a>[`enumerate_all_child_tasks()`](/tasks/python-net/aspose.tasks/project/enumerate_all_child_tasks/)|Recursively enumerates all project's tasks including root task.|
+|<a id="member-get_baseline_save_time"></a><a id="member-get_baseline_save_time-1186a372f38e43a63a4b"></a>[`get_baseline_save_time(arg0)`](/tasks/python-net/aspose.tasks/project/get_baseline_save_time/)|Returns the baseline save time.|
+|<a id="member-get_duration"></a><a id="member-get_duration-a3111ada5276defc8f82"></a>[`get_duration(val)`](/tasks/python-net/aspose.tasks/project/get_duration/#member-get_duration-a3111ada5276defc8f82)|Gets [Duration](/tasks/python-net/aspose.tasks/duration/) object with the specified number of units and default duration format which is defined in project's settings [aspose.tasks.Prj.DURATION\_FORMAT](/tasks/python-net/aspose.tasks/prj/duration_format/#member-DURATION_FORMAT-df4692a6b05dd7d3cb56).|
+|<a id="member-get_duration-846b818daf5083c1bbb2"></a>[`get_duration(val, time_unit)`](/tasks/python-net/aspose.tasks/project/get_duration/#member-get_duration-846b818daf5083c1bbb2)|Gets [Duration](/tasks/python-net/aspose.tasks/duration/) object with the specified number of [TimeUnitType](/tasks/python-net/aspose.tasks/timeunittype/) units.|
+|<a id="member-get_duration-7981164e6b3f58b68309"></a>[`get_duration(time_span, time_unit)`](/tasks/python-net/aspose.tasks/project/get_duration/#member-get_duration-7981164e6b3f58b68309)|Gets [Duration](/tasks/python-net/aspose.tasks/duration/) object with the specified System.TimeSpan value and specified [TimeUnitType](/tasks/python-net/aspose.tasks/timeunittype/) value.|
+|<a id="member-get_page_count"></a><a id="member-get_page_count-dddfbdd196f33b6fdbca"></a>[`get_page_count()`](/tasks/python-net/aspose.tasks/project/get_page_count/#member-get_page_count-dddfbdd196f33b6fdbca)|Returns page count for the project to be rendered using default [Timescale](/tasks/python-net/aspose.tasks.visualization/timescale/)(Days).|
+|<a id="member-get_page_count-1c8946d9126d2a22a820"></a>[`get_page_count(save_options)`](/tasks/python-net/aspose.tasks/project/get_page_count/#member-get_page_count-1c8946d9126d2a22a820)|Returns page count for the project to be rendered using given [SaveOptions](/tasks/python-net/aspose.tasks.saving/saveoptions/).|
+|<a id="member-get_page_count-fdb1baf70f6758c8448c"></a>[`get_page_count(page_size, scale)`](/tasks/python-net/aspose.tasks/project/get_page_count/#member-get_page_count-fdb1baf70f6758c8448c)|Returns page count for the project to be rendered using given [Timescale](/tasks/python-net/aspose.tasks.visualization/timescale/) and [PageSize](/tasks/python-net/aspose.tasks.visualization/pagesize/).|
+|<a id="member-get_page_count-22ead0ea2b0137b2e8ed"></a>[`get_page_count(page_size, scale, start_date, end_date)`](/tasks/python-net/aspose.tasks/project/get_page_count/#member-get_page_count-22ead0ea2b0137b2e8ed)|Returns page count for the project to be rendered using given [Timescale](/tasks/python-net/aspose.tasks.visualization/timescale/), [PresentationFormat](/tasks/python-net/aspose.tasks.visualization/presentationformat/) and date range.|
+|<a id="member-get_page_count-6bde643adb7485c4c8f9"></a>[`get_page_count(format)`](/tasks/python-net/aspose.tasks/project/get_page_count/#member-get_page_count-6bde643adb7485c4c8f9)|Returns page count for the project to be rendered using default [Timescale](/tasks/python-net/aspose.tasks.visualization/timescale/)(Days) and given [PresentationFormat](/tasks/python-net/aspose.tasks.visualization/presentationformat/)|
+|<a id="member-get_page_count-6c70162736388deb26e0"></a>[`get_page_count(format, scale)`](/tasks/python-net/aspose.tasks/project/get_page_count/#member-get_page_count-6c70162736388deb26e0)|Returns page count for the project to be rendered using given [Timescale](/tasks/python-net/aspose.tasks.visualization/timescale/) and [PresentationFormat](/tasks/python-net/aspose.tasks.visualization/presentationformat/).|
+|<a id="member-get_page_count-d38b0b7dd66f67f03afb"></a>[`get_page_count(scale)`](/tasks/python-net/aspose.tasks/project/get_page_count/#member-get_page_count-d38b0b7dd66f67f03afb)|Returns page count for the project to be rendered using given [Timescale](/tasks/python-net/aspose.tasks.visualization/timescale/).|
+|<a id="member-get_predecessors"></a><a id="member-get_predecessors-22e092cefe725f879364"></a>[`get_predecessors(arg0)`](/tasks/python-net/aspose.tasks/project/get_predecessors/)|Returns a collection of task links which are predecessors of the specified task.|
+|<a id="member-get_project_file_info"></a><a id="member-get_project_file_info-379749a6010836c0fe51"></a>[`get_project_file_info(stream)`](/tasks/python-net/aspose.tasks/project/get_project_file_info/#member-get_project_file_info-379749a6010836c0fe51)|Gets project file info from the stream.|
+|<a id="member-get_project_file_info-f977d57943048096f6b3"></a>[`get_project_file_info(filename)`](/tasks/python-net/aspose.tasks/project/get_project_file_info/#member-get_project_file_info-f977d57943048096f6b3)|Read project file info from the file.|
+|<a id="member-get_work"></a><a id="member-get_work-1f6307a13d1a3d826a32"></a>[`get_work(arg0)`](/tasks/python-net/aspose.tasks/project/get_work/)|Gets [Duration](/tasks/python-net/aspose.tasks/duration/) object with the specified System.Double value and default work format.|
+|<a id="member-recalculate"></a><a id="member-recalculate-872c8d43cbab93693965"></a>[`recalculate()`](/tasks/python-net/aspose.tasks/project/recalculate/#member-recalculate-872c8d43cbab93693965)|Reschedules all project tasks ids, outline levels, start/finish dates, sets early/late dates, calculates slacks, work and cost fields.|
+|<a id="member-recalculate-a2c33c8ef5bc131c4c6d"></a>[`recalculate(validate)`](/tasks/python-net/aspose.tasks/project/recalculate/#member-recalculate-a2c33c8ef5bc131c4c6d)|Reschedules all project tasks ids, outline levels, start/finish dates, sets early/late dates, calculates slacks, work and cost fields with optional validation.|
+|<a id="member-recalculate_resource_fields"></a><a id="member-recalculate_resource_fields-bb35d8d5af0adc0f5060"></a>[`recalculate_resource_fields()`](/tasks/python-net/aspose.tasks/project/recalculate_resource_fields/)|Recalculates Id, Start and Finish of resources.|
+|<a id="member-recalculate_resource_start_finish"></a><a id="member-recalculate_resource_start_finish-38cea3bee8b99dce4212"></a>[`recalculate_resource_start_finish()`](/tasks/python-net/aspose.tasks/project/recalculate_resource_start_finish/)|Recalculates Start and Finish of resources.|
+|<a id="member-remove_invalid_resource_assignments"></a><a id="member-remove_invalid_resource_assignments-e7d90c802ffd370c3fa5"></a>[`remove_invalid_resource_assignments()`](/tasks/python-net/aspose.tasks/project/remove_invalid_resource_assignments/)|Eliminates invalid resource assignments from the project resource assignments list.|
+|<a id="member-renumber_wbs_code"></a><a id="member-renumber_wbs_code-653f8ffb3247e72c01db"></a>[`renumber_wbs_code()`](/tasks/python-net/aspose.tasks/project/renumber_wbs_code/#member-renumber_wbs_code-653f8ffb3247e72c01db)|Renumber WBS code of all tasks.|
+|<a id="member-renumber_wbs_code-d3b11376e6806b8e7ddc"></a>[`renumber_wbs_code(task_ids)`](/tasks/python-net/aspose.tasks/project/renumber_wbs_code/#member-renumber_wbs_code-d3b11376e6806b8e7ddc)|Renumber WBS code of passed tasks.|
+|<a id="member-reschedule_uncompleted_work_to_start_after"></a><a id="member-reschedule_uncompleted_work_to_start_after-2cfe64d066445cdf8328"></a>[`reschedule_uncompleted_work_to_start_after(after)`](/tasks/python-net/aspose.tasks/project/reschedule_uncompleted_work_to_start_after/#member-reschedule_uncompleted_work_to_start_after-2cfe64d066445cdf8328)|Reschedules uncompleted project work to start after a specified date.|
+|<a id="member-reschedule_uncompleted_work_to_start_after-8561bb2250540a228ac2"></a>[`reschedule_uncompleted_work_to_start_after(after, task_collection)`](/tasks/python-net/aspose.tasks/project/reschedule_uncompleted_work_to_start_after/#member-reschedule_uncompleted_work_to_start_after-8561bb2250540a228ac2)|Reschedules uncompleted work for a specified list of tasks to start after a specified date.|
+|<a id="member-save"></a><a id="member-save-f5bfbe1680212f8f56e3"></a>[`save(stream, format)`](/tasks/python-net/aspose.tasks/project/save/#member-save-f5bfbe1680212f8f56e3)|Saves the project data to the stream.|
+|<a id="member-save-a47f15faeaf88f1bec12"></a>[`save(stream, options)`](/tasks/python-net/aspose.tasks/project/save/#member-save-a47f15faeaf88f1bec12)|Saves the project to a stream using the specified save options.|
+|<a id="member-save-9af96f5fbb87f0343d48"></a>[`save(filename)`](/tasks/python-net/aspose.tasks/project/save/#member-save-9af96f5fbb87f0343d48)|Saves the project data to the file in mpp format.|
+|<a id="member-save-e3bede16e1ae83c7a80e"></a>[`save(filename, format)`](/tasks/python-net/aspose.tasks/project/save/#member-save-e3bede16e1ae83c7a80e)|Saves the project data to the file.|
+|<a id="member-save-35fea3c81b66cdc913de"></a>[`save(filename, options)`](/tasks/python-net/aspose.tasks/project/save/#member-save-35fea3c81b66cdc913de)|Saves the document to a file using the specified save options.|
+|<a id="member-save_as_template"></a><a id="member-save_as_template-9247e692465eaef6c6c2"></a>[`save_as_template(stream)`](/tasks/python-net/aspose.tasks/project/save_as_template/#member-save_as_template-9247e692465eaef6c6c2)|Saves the project as a template to a specified stream.|
+|<a id="member-save_as_template-d20ba3efd333133dc3b6"></a>[`save_as_template(stream, options)`](/tasks/python-net/aspose.tasks/project/save_as_template/#member-save_as_template-d20ba3efd333133dc3b6)|Saves the project as a template to a specified stream.|
+|<a id="member-save_as_template-26d311bff238a395de2a"></a>[`save_as_template(file_name)`](/tasks/python-net/aspose.tasks/project/save_as_template/#member-save_as_template-26d311bff238a395de2a)|Saves the project as a template to the specified file path.|
+|<a id="member-save_as_template-404647f6d65d785628a8"></a>[`save_as_template(file_name, options)`](/tasks/python-net/aspose.tasks/project/save_as_template/#member-save_as_template-404647f6d65d785628a8)|Saves the project as a template.|
+|<a id="member-save_report"></a><a id="member-save_report-fedc9f84193dd6020bd8"></a>[`save_report(stream)`](/tasks/python-net/aspose.tasks/project/save_report/#member-save_report-fedc9f84193dd6020bd8)|Saves the project overview report to the stream.|
+|<a id="member-save_report-5204b313ead29e0bd488"></a>[`save_report(stream, report_type)`](/tasks/python-net/aspose.tasks/project/save_report/#member-save_report-5204b313ead29e0bd488)|Saves the project report of the specified type to the specified stream.|
+|<a id="member-save_report-7e568a092ec98d8b3167"></a>[`save_report(file_name)`](/tasks/python-net/aspose.tasks/project/save_report/#member-save_report-7e568a092ec98d8b3167)|Saves the project overview report to PDF file.|
+|<a id="member-save_report-663bc3ee074736603236"></a>[`save_report(file_name, report_type)`](/tasks/python-net/aspose.tasks/project/save_report/#member-save_report-663bc3ee074736603236)|Saves the project report of the specified type in PDF format to the specified file path.|
+|<a id="member-select_all_child_tasks"></a><a id="member-select_all_child_tasks-b9cf171932b209347067"></a>[`select_all_child_tasks()`](/tasks/python-net/aspose.tasks/project/select_all_child_tasks/)|Recursively collects all child tasks of the root task.|
+|<a id="member-set_baseline"></a><a id="member-set_baseline-d3875f75755e2598a953"></a>[`set_baseline(baseline_type)`](/tasks/python-net/aspose.tasks/project/set_baseline/#member-set_baseline-d3875f75755e2598a953)|Saves baseline fields to the specified baseline for the entire project.|
+|<a id="member-set_baseline-b309388d230e440b34de"></a>[`set_baseline(baseline_type, task_collection)`](/tasks/python-net/aspose.tasks/project/set_baseline/#member-set_baseline-b309388d230e440b34de)|Saves baseline fields to the specified baseline for the selected tasks.|
+|<a id="member-set_baseline_save_time"></a><a id="member-set_baseline_save_time-e674fa87eff82b99ddc0"></a>[`set_baseline_save_time(arg0, arg1)`](/tasks/python-net/aspose.tasks/project/set_baseline_save_time/)|Sets the baseline save time.|
+|<a id="member-update_project_work_as_complete"></a><a id="member-update_project_work_as_complete-dab4660f24dcb1d7c56a"></a>[`update_project_work_as_complete(complete_through, set_zero_or_hundred_percent_complete_only)`](/tasks/python-net/aspose.tasks/project/update_project_work_as_complete/#member-update_project_work_as_complete-dab4660f24dcb1d7c56a)|Updates all work as complete through a specified date for the entire project.|
+|<a id="member-update_project_work_as_complete-ed3e5120ab3f0b0b2c39"></a>[`update_project_work_as_complete(complete_through, set_zero_or_hundred_percent_complete_only, task_collection)`](/tasks/python-net/aspose.tasks/project/update_project_work_as_complete/#member-update_project_work_as_complete-ed3e5120ab3f0b0b2c39)|Updates all work as complete through a specified date for the specified list of tasks.|
+
+### Remarks
+
+The Project is a central class in the Aspose.Tasks library. One can use Project to read one of supported project management formats: MPP, MPT, MPX, XML. To load an existing document in any of the supported formats, pass a file name or a stream into one of the Project constructors. To create a blank project, call the parameterless constructor.Use one of the Save method overloads to save the project in any of the [SaveFileFormat](/tasks/python-net/aspose.tasks.saving/savefileformat/) formats: Primavera: P6 XML, PM XER; Microsoft Excel: XLSX, XML; Fixed Layout: PDF; Images: JPEG, PNG, BMP, TIFF, SVG; Text: TXT; Others: HTML.The Project stores project-wide information such as [aspose.tasks.Project.views](/tasks/python-net/aspose.tasks/project/views/#member-views-f197dbda37acc37b19d9), [aspose.tasks.Project.built\_in\_props](/tasks/python-net/aspose.tasks/project/built_in_props/#member-built_in_props-39dfcb6e652892e1cef5), [aspose.tasks.Project.custom\_props](/tasks/python-net/aspose.tasks/project/custom_props/#member-custom_props-ebfea57e31188e62d540), and [aspose.tasks.Project.extended\_attributes](/tasks/python-net/aspose.tasks/project/extended_attributes/#member-extended_attributes-faf266d21bd9e03bc6eb). Most of these objects are accessible via the corresponding properties of the Project class.The Project is a root entity that contains entry points to manipulate other project entities, such as [Task](/tasks/python-net/aspose.tasks/task/), [Resource](/tasks/python-net/aspose.tasks/resource/), [ResourceAssignment](/tasks/python-net/aspose.tasks/resourceassignment/), [ExtendedAttribute](/tasks/python-net/aspose.tasks/extendedattribute/) and [Calendar](/tasks/python-net/aspose.tasks/calendar/). The Project entities can be accessed via typed collections, for example [aspose.tasks.Task.children](/tasks/python-net/aspose.tasks/task/children/#member-children-fe0940b6c847b48ab8e2), [aspose.tasks.Project.resources](/tasks/python-net/aspose.tasks/project/resources/#member-resources-c868db70205c91f561a3), [aspose.tasks.Project.resource\_assignments](/tasks/python-net/aspose.tasks/project/resource_assignments/#member-resource_assignments-972a41bc95abed1f3bd0), etc.
 
 ### See Also
 

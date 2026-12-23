@@ -11,13 +11,12 @@ url: /python-net/aspose.tasks.riskanalysis/riskanalysisresult/
 
 Represents a result of risk analysis.
 
-The RiskAnalysisResult type exposes the following members:
 ## Methods
 | Name | Description |
 | :- | :- |
-|save_report(stream)|Saves the risk analysis report to the stream in PDF format.|
-|save_report(file_name)|Saves the risk analysis report to the specified file path in PDF format.|
-|get_risk_items(item_type)|Returns an instance of the [RiskItemStatisticsCollection](/tasks/python-net/aspose.tasks.riskanalysis/riskitemstatisticscollection/) for the specified risk type.|
+|<a id="member-get_risk_items"></a><a id="member-get_risk_items-0e57f33b0097a876fca1"></a>[`get_risk_items(arg0)`](/tasks/python-net/aspose.tasks.riskanalysis/riskanalysisresult/get_risk_items/)|Returns an instance of the [RiskItemStatisticsCollection](/tasks/python-net/aspose.tasks.riskanalysis/riskitemstatisticscollection/) for the specified risk type.|
+|<a id="member-save_report"></a><a id="member-save_report-fedc9f84193dd6020bd8"></a>[`save_report(stream)`](/tasks/python-net/aspose.tasks.riskanalysis/riskanalysisresult/save_report/#member-save_report-fedc9f84193dd6020bd8)|Saves the risk analysis report to the stream in PDF format.|
+|<a id="member-save_report-7e568a092ec98d8b3167"></a>[`save_report(file_name)`](/tasks/python-net/aspose.tasks.riskanalysis/riskanalysisresult/save_report/#member-save_report-7e568a092ec98d8b3167)|Saves the risk analysis report to the specified file path in PDF format.|
 
 ### See Also
 

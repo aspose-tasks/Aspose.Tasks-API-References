@@ -3,7 +3,7 @@ title: Border
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 290
+weight: 330
 url: /python-net/aspose.tasks.visualization/border/
 ---
 
@@ -14,9 +14,9 @@ Specifies the type borders.
 ## Members
 | Member name | Description |
 | :- | :- |
-|NO_BORDER|No border.|
-|AROUND_EVERY_PAGE|Around every page.|
-|OUTSIDE_PAGES|On the outside pages.|
+|<a id="member-NO_BORDER"></a>`NO_BORDER`|No border.|
+|<a id="member-AROUND_EVERY_PAGE"></a>`AROUND_EVERY_PAGE`|Around every page.|
+|<a id="member-OUTSIDE_PAGES"></a>`OUTSIDE_PAGES`|On the outside pages.|
 
 ### See Also
 

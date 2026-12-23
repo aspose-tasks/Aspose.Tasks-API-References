@@ -3,7 +3,7 @@ title: IProgressNotificationCallback
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 530
+weight: 580
 url: /python-net/aspose.tasks/iprogressnotificationcallback/
 ---
 
@@ -11,11 +11,14 @@ url: /python-net/aspose.tasks/iprogressnotificationcallback/
 
 Represents a callback interface for receiving notifications during long-running project operations.
 
-The IProgressNotificationCallback type exposes the following members:
 ## Methods
 | Name | Description |
 | :- | :- |
-|notify(args)|Called during project long-running operations to provide progress information.|
+|<a id="member-notify"></a><a id="member-notify-064dc875ab373a1b00c8"></a>[`notify(args)`](/tasks/python-net/aspose.tasks/iprogressnotificationcallback/notify/)|Called during project long-running operations to provide progress information.|
+
+### Remarks
+
+This interface allows clients to receive progress updates. Implement this interface to track the operation progress.
 
 ### See Also
 

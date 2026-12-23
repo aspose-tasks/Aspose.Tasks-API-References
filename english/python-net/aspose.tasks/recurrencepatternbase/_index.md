@@ -3,7 +3,7 @@ title: RecurrencePatternBase
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 960
+weight: 1080
 url: /python-net/aspose.tasks/recurrencepatternbase/
 ---
 
@@ -11,11 +11,10 @@ url: /python-net/aspose.tasks/recurrencepatternbase/
 
 Represents the base class of recurrence pattern.
 
-The RecurrencePatternBase type exposes the following members:
 ## Properties
 | Name | Description |
 | :- | :- |
-|recurrence_range|Gets or sets the recurrence range.|
+|<a id="member-recurrence_range"></a><a id="member-recurrence_range-5103edbfda0f27b00c0d"></a>[`recurrence_range`](/tasks/python-net/aspose.tasks/recurrencepatternbase/recurrence_range/)|Gets or sets the recurrence range.|
 
 ### See Also
 

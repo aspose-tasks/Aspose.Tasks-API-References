@@ -3,7 +3,7 @@ title: ResourceValidationException
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 1070
+weight: 1190
 url: /python-net/aspose.tasks/resourcevalidationexception/
 ---
 
@@ -11,11 +11,12 @@ url: /python-net/aspose.tasks/resourcevalidationexception/
 
 Represents an exception which is thrown when errors are found in resource's properties.
 
-The ResourceValidationException type exposes the following members:
+**Inheritance:** [aspose.tasks.ValidationException](/tasks/python-net/aspose.tasks/validationexception/)
+
 ## Properties
 | Name | Description |
 | :- | :- |
-|resource|Gets the resource which caused the exception.|
+|<a id="member-resource"></a><a id="member-resource-09ece610a5751a67b373"></a>[`resource`](/tasks/python-net/aspose.tasks/resourcevalidationexception/resource/)|Gets the resource which caused the exception.|
 
 ### See Also
 

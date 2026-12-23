@@ -3,24 +3,24 @@ title: aspose.tasks.visualization
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 90
+weight: 100
 url: /python-net/aspose.tasks.visualization/
 ---
 
 
-Contains helper classes for rendering.
-
 ## Classes
 | Class | Description |
 | :- | :- |
+|[AssignmentToColumnTextConverter](/tasks/python-net/aspose.tasks.visualization/assignmenttocolumntextconverter/)|ResourceAssignment data to column's string converter.|
 |[AssignmentViewColumn](/tasks/python-net/aspose.tasks.visualization/assignmentviewcolumn/)|Project's view class.|
 |[BarStyle](/tasks/python-net/aspose.tasks.visualization/barstyle/)|Change the visual style of the bar for the item in the project view.|
+|[DateTimeConverter](/tasks/python-net/aspose.tasks.visualization/datetimeconverter/)|Represents a converter method to convert date to string in view timescale tiers.|
 |[FontDescriptor](/tasks/python-net/aspose.tasks.visualization/fontdescriptor/)|Represents font information.|
 |[GanttBarStyle](/tasks/python-net/aspose.tasks.visualization/ganttbarstyle/)|Represents a bar style used by MSP in Gantt Chart view.|
 |[GanttChartColumn](/tasks/python-net/aspose.tasks.visualization/ganttchartcolumn/)|Project's view class|
 |[Gridline](/tasks/python-net/aspose.tasks.visualization/gridline/)|The horizontal or vertical line that appears in the project view.|
 |[Gridlines](/tasks/python-net/aspose.tasks.visualization/gridlines/)|Represents gridlines that appear in a GanttChart view.|
-|[HeaderFooterInfo](/tasks/python-net/aspose.tasks.visualization/headerfooterinfo/)|Represents visual content of the header, footer or legend which is used for printing \ rendering of views.|
+|[HeaderFooterInfo](/tasks/python-net/aspose.tasks.visualization/headerfooterinfo/)|Represents visual content of the header, footer or legend which is used for printing \\ rendering of views.|
 |[ITextStyleModificationCallback](/tasks/python-net/aspose.tasks.visualization/itextstylemodificationcallback/)|Represents a callback that is called before TextStyle is applied to a table cell.|
 |[PageInfo](/tasks/python-net/aspose.tasks.visualization/pageinfo/)|Represents page setup data which is present in MPP file format and used for printing.|
 |[PageLegend](/tasks/python-net/aspose.tasks.visualization/pagelegend/)|Represents a page legend which is used for project printing.|
@@ -31,9 +31,12 @@ Contains helper classes for rendering.
 |[ProgressLines](/tasks/python-net/aspose.tasks.visualization/progresslines/)|Represents progress lines in a Gantt Chart view.|
 |[ProjectView](/tasks/python-net/aspose.tasks.visualization/projectview/)|Project's view class|
 |[RecurringInterval](/tasks/python-net/aspose.tasks.visualization/recurringinterval/)|Represents recurring intervals used in progress lines of a Gantt Chart view.|
+|[ResourceToColumnTextConverter](/tasks/python-net/aspose.tasks.visualization/resourcetocolumntextconverter/)|Resource's data to column's string converter.|
 |[ResourceViewColumn](/tasks/python-net/aspose.tasks.visualization/resourceviewcolumn/)|Project's view class used in ResourceUsage view and ResourceSheet view.|
 |[TableTextStyle](/tasks/python-net/aspose.tasks.visualization/tabletextstyle/)|Represents a text style in a view table.|
+|[TaskBarTextConverter](/tasks/python-net/aspose.tasks.visualization/taskbartextconverter/)|Custom converter of task's data to bar text.|
 |[TaskTextStyleEventArgs](/tasks/python-net/aspose.tasks.visualization/tasktextstyleeventargs/)|This class represents set of data that related to the rendering of table cell's content.|
+|[TaskToColumnTextConverter](/tasks/python-net/aspose.tasks.visualization/tasktocolumntextconverter/)|Task's data to column's string converter.|
 |[TextStyle](/tasks/python-net/aspose.tasks.visualization/textstyle/)|Change the visual style of the text for an item in the project view.|
 |[TimescaleTier](/tasks/python-net/aspose.tasks.visualization/timescaletier/)|Represents a single tier of the timescale on a Gantt Chart.|
 |[ViewColumn](/tasks/python-net/aspose.tasks.visualization/viewcolumn/)|Represents a column in a project view.|

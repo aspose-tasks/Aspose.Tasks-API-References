@@ -3,7 +3,7 @@ title: RateType
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2730
+weight: 2790
 url: /python-net/aspose.tasks/ratetype/
 ---
 
@@ -14,12 +14,12 @@ Specifies the unique identifiers of a rate table.
 ## Members
 | Member name | Description |
 | :- | :- |
-|UNDEFINED|Indicates Undefined rate type.|
-|A|Indicates A rate type.|
-|B|Indicates B rate type.|
-|C|Indicates C rate type.|
-|D|Indicates D rate type.|
-|E|Indicates E rate type.|
+|<a id="member-UNDEFINED"></a>`UNDEFINED`|Indicates Undefined rate type.|
+|<a id="member-A"></a>`A`|Indicates A rate type.|
+|<a id="member-B"></a>`B`|Indicates B rate type.|
+|<a id="member-C"></a>`C`|Indicates C rate type.|
+|<a id="member-D"></a>`D`|Indicates D rate type.|
+|<a id="member-E"></a>`E`|Indicates E rate type.|
 
 ### See Also
 

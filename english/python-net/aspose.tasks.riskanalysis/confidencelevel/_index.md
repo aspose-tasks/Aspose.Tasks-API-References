@@ -9,16 +9,16 @@ url: /python-net/aspose.tasks.riskanalysis/confidencelevel/
 
 ## ConfidenceLevel enumeration
 
-Specifies supported confidence levels used in risk analysis that correspond to <br/>            the percentage of the time the actual values will be within optimistic and pessimistic estimates.
+Specifies supported confidence levels used in risk analysis that correspond to the percentage of the time the actual values will be within optimistic and pessimistic estimates.
 
 ## Members
 | Member name | Description |
 | :- | :- |
-|CL99|99 % Confidence Level.|
-|CL95|95 % Confidence Level.|
-|CL90|90 % Confidence Level.|
-|CL85|85 % Confidence Level.|
-|CL75|75 % Confidence Level.|
+|<a id="member-CL99"></a>`CL99`|99 % Confidence Level.|
+|<a id="member-CL95"></a>`CL95`|95 % Confidence Level.|
+|<a id="member-CL90"></a>`CL90`|90 % Confidence Level.|
+|<a id="member-CL85"></a>`CL85`|85 % Confidence Level.|
+|<a id="member-CL75"></a>`CL75`|75 % Confidence Level.|
 
 ### See Also
 
