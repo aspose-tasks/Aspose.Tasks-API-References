@@ -3,7 +3,7 @@ title: TaskValidationException
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 1230
+weight: 1360
 url: /python-net/aspose.tasks/taskvalidationexception/
 ---
 
@@ -11,11 +11,12 @@ url: /python-net/aspose.tasks/taskvalidationexception/
 
 Represents an exception which is thrown when errors are found in project's tasks after recalculation.
 
-The TaskValidationException type exposes the following members:
+**Inheritance:** [aspose.tasks.RecalculationValidationException](/tasks/python-net/aspose.tasks/recalculationvalidationexception/)
+
 ## Properties
 | Name | Description |
 | :- | :- |
-|task|Gets the task which caused the exception.|
+|<a id="member-task"></a><a id="member-task-8d41f781bb73e6b70a23"></a>[`task`](/tasks/python-net/aspose.tasks/taskvalidationexception/task/)|Gets the task which caused the exception.|
 
 ### See Also
 

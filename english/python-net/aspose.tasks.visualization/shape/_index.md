@@ -3,7 +3,7 @@ title: Shape
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 480
+weight: 520
 url: /python-net/aspose.tasks.visualization/shape/
 ---
 
@@ -14,17 +14,17 @@ Shape of a marker at the beginning or end of the bar style to be rendered when s
 ## Members
 | Member name | Description |
 | :- | :- |
-|NONE|Indicates None shape.|
-|VERTICAL_LINE|Indicates Vertical line shape.|
-|PENTAGON|Indicates Pentagon shape.|
-|TRIANGLE|Indicates Triangle shape.|
-|LEFT_BRACKET|Indicates Left bracket shape.|
-|RIGHT_BRACKET|Indicates Right bracket shape.|
-|ARROW_DOWN|Indicates ArrowDown shape.|
-|LEFT_FADE|Indicates Left fade shape.|
-|RIGHT_FADE|Indicates Right fade shape.|
-|DIAMOND|Indicates Diamond shape.|
-|CIRCLE|Indicates Circle shape.|
+|<a id="member-NONE"></a>`NONE`|Indicates None shape.|
+|<a id="member-VERTICAL_LINE"></a>`VERTICAL_LINE`|Indicates Vertical line shape.|
+|<a id="member-PENTAGON"></a>`PENTAGON`|Indicates Pentagon shape.|
+|<a id="member-TRIANGLE"></a>`TRIANGLE`|Indicates Triangle shape.|
+|<a id="member-LEFT_BRACKET"></a>`LEFT_BRACKET`|Indicates Left bracket shape.|
+|<a id="member-RIGHT_BRACKET"></a>`RIGHT_BRACKET`|Indicates Right bracket shape.|
+|<a id="member-ARROW_DOWN"></a>`ARROW_DOWN`|Indicates ArrowDown shape.|
+|<a id="member-LEFT_FADE"></a>`LEFT_FADE`|Indicates Left fade shape.|
+|<a id="member-RIGHT_FADE"></a>`RIGHT_FADE`|Indicates Right fade shape.|
+|<a id="member-DIAMOND"></a>`DIAMOND`|Indicates Diamond shape.|
+|<a id="member-CIRCLE"></a>`CIRCLE`|Indicates Circle shape.|
 
 ### See Also
 

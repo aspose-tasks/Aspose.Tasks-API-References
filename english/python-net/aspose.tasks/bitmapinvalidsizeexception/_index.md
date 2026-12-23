@@ -3,7 +3,7 @@ title: BitmapInvalidSizeException
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 80
+weight: 100
 url: /python-net/aspose.tasks/bitmapinvalidsizeexception/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.tasks/bitmapinvalidsizeexception/
 
 Represents exception which occurs when there is not enough memory to create a bitmap instance.
 
-The BitmapInvalidSizeException type exposes the following members:
+**Inheritance:** [aspose.tasks.DotNetError](/tasks/python-net/aspose.tasks/dotneterror/)
 
 ### See Also
 

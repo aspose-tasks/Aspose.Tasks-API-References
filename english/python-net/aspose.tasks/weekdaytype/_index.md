@@ -3,7 +3,7 @@ title: WeekdayType
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2930
+weight: 3000
 url: /python-net/aspose.tasks/weekdaytype/
 ---
 
@@ -14,14 +14,14 @@ Represents a weekday of a project in the instance of [RecurringTaskInfo](/tasks/
 ## Members
 | Member name | Description |
 | :- | :- |
-|NONE|Indicates None weekday type.|
-|SUNDAY|Indicates Sunday weekday type.|
-|MONDAY|Indicates Monday weekday type.|
-|TUESDAY|Indicates Tuesday weekday type.|
-|WEDNESDAY|Indicates Wednesday weekday type.|
-|THURSDAY|Indicates Thursday weekday type.|
-|FRIDAY|Indicates Friday weekday type.|
-|SATURDAY|Indicates Saturday weekday type.|
+|<a id="member-NONE"></a>`NONE`|Indicates None weekday type.|
+|<a id="member-SUNDAY"></a>`SUNDAY`|Indicates Sunday weekday type.|
+|<a id="member-MONDAY"></a>`MONDAY`|Indicates Monday weekday type.|
+|<a id="member-TUESDAY"></a>`TUESDAY`|Indicates Tuesday weekday type.|
+|<a id="member-WEDNESDAY"></a>`WEDNESDAY`|Indicates Wednesday weekday type.|
+|<a id="member-THURSDAY"></a>`THURSDAY`|Indicates Thursday weekday type.|
+|<a id="member-FRIDAY"></a>`FRIDAY`|Indicates Friday weekday type.|
+|<a id="member-SATURDAY"></a>`SATURDAY`|Indicates Saturday weekday type.|
 
 ### See Also
 

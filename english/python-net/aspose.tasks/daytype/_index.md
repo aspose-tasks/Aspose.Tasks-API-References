@@ -3,7 +3,7 @@ title: DayType
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2450
+weight: 2500
 url: /python-net/aspose.tasks/daytype/
 ---
 
@@ -14,14 +14,14 @@ Specifies the day of a week.
 ## Members
 | Member name | Description |
 | :- | :- |
-|EXCEPTION|Indicates Exception day type.|
-|SUNDAY|Indicates Sunday day type.|
-|MONDAY|Indicates Monday day type.|
-|TUESDAY|Indicates Tuesday day type.|
-|WEDNESDAY|Indicates Wednesday day type.|
-|THURSDAY|Indicates Thursday day type.|
-|FRIDAY|Indicates Friday day type.|
-|SATURDAY|Indicates Saturday day type.|
+|<a id="member-EXCEPTION"></a>`EXCEPTION`|Indicates Exception day type.|
+|<a id="member-SUNDAY"></a>`SUNDAY`|Indicates Sunday day type.|
+|<a id="member-MONDAY"></a>`MONDAY`|Indicates Monday day type.|
+|<a id="member-TUESDAY"></a>`TUESDAY`|Indicates Tuesday day type.|
+|<a id="member-WEDNESDAY"></a>`WEDNESDAY`|Indicates Wednesday day type.|
+|<a id="member-THURSDAY"></a>`THURSDAY`|Indicates Thursday day type.|
+|<a id="member-FRIDAY"></a>`FRIDAY`|Indicates Friday day type.|
+|<a id="member-SATURDAY"></a>`SATURDAY`|Indicates Saturday day type.|
 
 ### See Also
 

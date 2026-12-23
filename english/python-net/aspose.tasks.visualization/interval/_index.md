@@ -3,7 +3,7 @@ title: Interval
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 410
+weight: 450
 url: /python-net/aspose.tasks.visualization/interval/
 ---
 
@@ -14,9 +14,9 @@ Specifies recurring intervals to display progress lines at.
 ## Members
 | Member name | Description |
 | :- | :- |
-|DAILY|Indicates Daily interval.|
-|WEEKLY|Indicates Weekly interval.|
-|MONTHLY|Indicates Monthly interval.|
+|<a id="member-DAILY"></a>`DAILY`|Indicates Daily interval.|
+|<a id="member-WEEKLY"></a>`WEEKLY`|Indicates Weekly interval.|
+|<a id="member-MONTHLY"></a>`MONTHLY`|Indicates Monthly interval.|
 
 ### See Also
 

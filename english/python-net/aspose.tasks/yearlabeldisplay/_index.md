@@ -3,7 +3,7 @@ title: YearLabelDisplay
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2960
+weight: 3030
 url: /python-net/aspose.tasks/yearlabeldisplay/
 ---
 
@@ -14,9 +14,9 @@ Specifies how the year label displays.
 ## Members
 | Member name | Description |
 | :- | :- |
-|Y|Sets the Years list in MS Project as mo.|
-|YR|Sets the Years list in MS Project as mon.|
-|YEAR|Sets the Years list in MS Project as month.|
+|<a id="member-Y"></a>`Y`|Sets the Years list in MS Project as mo.|
+|<a id="member-YR"></a>`YR`|Sets the Years list in MS Project as mon.|
+|<a id="member-YEAR"></a>`YEAR`|Sets the Years list in MS Project as month.|
 
 ### See Also
 

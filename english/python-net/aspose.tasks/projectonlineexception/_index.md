@@ -3,7 +3,7 @@ title: ProjectOnlineException
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 880
+weight: 990
 url: /python-net/aspose.tasks/projectonlineexception/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.tasks/projectonlineexception/
 
 Represents an exception which is thrown when errors are found during interaction with Project Online or Project Server instance.
 
-The ProjectOnlineException type exposes the following members:
+**Inheritance:** [aspose.tasks.TasksException](/tasks/python-net/aspose.tasks/tasksexception/)
 
 ### See Also
 

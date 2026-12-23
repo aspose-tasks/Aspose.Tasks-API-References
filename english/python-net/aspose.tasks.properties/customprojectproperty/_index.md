@@ -11,13 +11,14 @@ url: /python-net/aspose.tasks.properties/customprojectproperty/
 
 Represents a custom property.
 
-The CustomProjectProperty type exposes the following members:
+**Inheritance:** [aspose.tasks.properties.Property](/tasks/python-net/aspose.tasks.properties/property/)
+
 ## Properties
 | Name | Description |
 | :- | :- |
-|name|Gets a name of the property.|
-|value|Gets or sets a value of the property.|
-|type|Gets a type of the property.|
+|[`name`](/tasks/python-net/aspose.tasks.properties/property/name/)|Gets a name of the property. (Inherited from [Property](/tasks/python-net/aspose.tasks.properties/property/))|
+|<a id="member-type"></a><a id="member-type-c9da312c3054dd86cace"></a>[`type`](/tasks/python-net/aspose.tasks.properties/customprojectproperty/type/)|Gets a type of the property.|
+|[`value`](/tasks/python-net/aspose.tasks.properties/property/value/)|Gets or sets a value of the property. (Inherited from [Property](/tasks/python-net/aspose.tasks.properties/property/))|
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: RecurrencePattern
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2740
+weight: 2800
 url: /python-net/aspose.tasks/recurrencepattern/
 ---
 
@@ -14,10 +14,10 @@ Represents a type of recurrence pattern of a recurrent task.
 ## Members
 | Member name | Description |
 | :- | :- |
-|DAILY|Daily pattern.|
-|WEEKLY|Weekly pattern.|
-|MONTHLY|Monthly pattern.|
-|YEARLY|Yearly pattern.|
+|<a id="member-DAILY"></a>`DAILY`|Daily pattern.|
+|<a id="member-WEEKLY"></a>`WEEKLY`|Weekly pattern.|
+|<a id="member-MONTHLY"></a>`MONTHLY`|Monthly pattern.|
+|<a id="member-YEARLY"></a>`YEARLY`|Yearly pattern.|
 
 ### See Also
 

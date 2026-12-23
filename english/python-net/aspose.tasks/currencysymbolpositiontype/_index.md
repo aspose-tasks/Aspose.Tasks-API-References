@@ -3,7 +3,7 @@ title: CurrencySymbolPositionType
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2410
+weight: 2460
 url: /python-net/aspose.tasks/currencysymbolpositiontype/
 ---
 
@@ -14,11 +14,15 @@ Specifies the position of a currency symbol.
 ## Members
 | Member name | Description |
 | :- | :- |
-|UNDEFINED|Indicates undefined value means that the field was not defined in original project file.|
-|BEFORE|Indicates Before currency symbol position type.|
-|AFTER|Indicates After currency symbol position type.|
-|BEFORE_WITH_SPACE|Indicates BeforeWithSpace currency symbol position type.|
-|AFTER_WITH_SPACE|Indicates AfterWithSpace currency symbol position type.|
+|<a id="member-UNDEFINED"></a>`UNDEFINED`|Indicates undefined value means that the field was not defined in original project file.|
+|<a id="member-BEFORE"></a>`BEFORE`|Indicates Before currency symbol position type.|
+|<a id="member-AFTER"></a>`AFTER`|Indicates After currency symbol position type.|
+|<a id="member-BEFORE_WITH_SPACE"></a>`BEFORE_WITH_SPACE`|Indicates BeforeWithSpace currency symbol position type.|
+|<a id="member-AFTER_WITH_SPACE"></a>`AFTER_WITH_SPACE`|Indicates AfterWithSpace currency symbol position type.|
+
+### Remarks
+
+While exporting into XML the Undefined values will be eliminated from resulting XML.
 
 ### See Also
 

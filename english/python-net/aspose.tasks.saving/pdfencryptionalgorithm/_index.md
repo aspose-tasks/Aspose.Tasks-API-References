@@ -14,8 +14,8 @@ Specifies the encryption algorithm to use for encrypting a PDF document.
 ## Members
 | Member name | Description |
 | :- | :- |
-|RC4_40|Specifies the encryption algorithm to use for encrypting a PDF document.|
-|RC4_128|Specifies the encryption algorithm to use for encrypting a PDF document.|
+|<a id="member-RC4_40"></a>`RC4_40`|Specifies the encryption algorithm to use for encrypting a PDF document.|
+|<a id="member-RC4_128"></a>`RC4_128`|Specifies the encryption algorithm to use for encrypting a PDF document.|
 
 ### See Also
 

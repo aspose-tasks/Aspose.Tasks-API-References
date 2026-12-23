@@ -14,10 +14,10 @@ Specifies which calendar to use for scheduling Relationship Lag in Primavera pro
 ## Members
 | Member name | Description |
 | :- | :- |
-|PREDECESSOR|Use predecessor activity calendar|
-|SUCCESSOR|Use successor activity calendar|
-|CALENDAR_24_HOUR|Use 24 Hours calendar|
-|DEFAULT|Use project default calendar|
+|<a id="member-PREDECESSOR"></a>`PREDECESSOR`|Use predecessor activity calendar|
+|<a id="member-SUCCESSOR"></a>`SUCCESSOR`|Use successor activity calendar|
+|<a id="member-CALENDAR_24_HOUR"></a>`CALENDAR_24_HOUR`|Use 24 Hours calendar|
+|<a id="member-DEFAULT"></a>`DEFAULT`|Use project default calendar|
 
 ### See Also
 

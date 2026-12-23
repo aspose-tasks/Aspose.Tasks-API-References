@@ -3,7 +3,7 @@ title: DailyCalendarRepetition
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 210
+weight: 230
 url: /python-net/aspose.tasks/dailycalendarrepetition/
 ---
 
@@ -11,15 +11,16 @@ url: /python-net/aspose.tasks/dailycalendarrepetition/
 
 Represents a class for repetitions in daily recurrence pattern based on calendar days.
 
-The DailyCalendarRepetition type exposes the following members:
+**Inheritance:** [aspose.tasks.DailyRepetitionBase](/tasks/python-net/aspose.tasks/dailyrepetitionbase/)
+
 ## Constructors
 | Name | Description |
 | :- | :- |
-|DailyCalendarRepetition()|Initializes a new instance of the [DailyCalendarRepetition](/tasks/python-net/aspose.tasks/dailycalendarrepetition/) class.|
+|<a id="member-__init__"></a><a id="member-__init__-c7fa452778905e4b7183"></a>[`DailyCalendarRepetition()`](/tasks/python-net/aspose.tasks/dailycalendarrepetition/__init__/)|Initializes a new instance of the [DailyCalendarRepetition](/tasks/python-net/aspose.tasks/dailycalendarrepetition/) class.|
 ## Properties
 | Name | Description |
 | :- | :- |
-|repetition_interval|Gets or sets a number of days which represents the interval in days between occurrences.|
+|[`repetition_interval`](/tasks/python-net/aspose.tasks/dailyrepetitionbase/repetition_interval/)|Gets or sets a number of days which represents the interval in days between occurrences. (Inherited from [DailyRepetitionBase](/tasks/python-net/aspose.tasks/dailyrepetitionbase/))|
 
 ### See Also
 

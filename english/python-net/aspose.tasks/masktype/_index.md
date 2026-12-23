@@ -3,7 +3,7 @@ title: MaskType
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2610
+weight: 2660
 url: /python-net/aspose.tasks/masktype/
 ---
 
@@ -14,17 +14,17 @@ Specifies the type of a mask.
 ## Members
 | Member name | Description |
 | :- | :- |
-|NULL|Indicates Null mask type.|
-|NUMBERS|Indicates Numbers mask type.|
-|UPPER_CASE_LETTERS|Indicates UpperCaseLetters mask type.|
-|LOWER_CASE_LETTERS|Indicates LowerCaseLetters mask type.|
-|CHARACTERS|Indicates Characters mask type.|
-|VAL4|Indicates Lookup for Cost mask type.|
-|VAL5|Indicates Lookup for Dates mask type.|
-|VAL6|Indicates Lookup for Durations mask type.|
-|VAL7|Indicates Lookup for Numbers mask type.|
-|VAL8|Indicates Lookup for Flags mask type.|
-|VAL9|Indicates Lookup for FinishDate mask type.|
+|<a id="member-NULL"></a>`NULL`|Indicates `None` mask type.|
+|<a id="member-NUMBERS"></a>`NUMBERS`|Indicates Numbers mask type.|
+|<a id="member-UPPER_CASE_LETTERS"></a>`UPPER_CASE_LETTERS`|Indicates UpperCaseLetters mask type.|
+|<a id="member-LOWER_CASE_LETTERS"></a>`LOWER_CASE_LETTERS`|Indicates LowerCaseLetters mask type.|
+|<a id="member-CHARACTERS"></a>`CHARACTERS`|Indicates Characters mask type.|
+|<a id="member-VAL4"></a>`VAL4`|Indicates Lookup for Cost mask type.|
+|<a id="member-VAL5"></a>`VAL5`|Indicates Lookup for Dates mask type.|
+|<a id="member-VAL6"></a>`VAL6`|Indicates Lookup for Durations mask type.|
+|<a id="member-VAL7"></a>`VAL7`|Indicates Lookup for Numbers mask type.|
+|<a id="member-VAL8"></a>`VAL8`|Indicates Lookup for Flags mask type.|
+|<a id="member-VAL9"></a>`VAL9`|Indicates Lookup for FinishDate mask type.|
 
 ### See Also
 

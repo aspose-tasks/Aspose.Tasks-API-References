@@ -3,7 +3,7 @@ title: RecurrenceRangeBase
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 970
+weight: 1090
 url: /python-net/aspose.tasks/recurrencerangebase/
 ---
 
@@ -11,11 +11,10 @@ url: /python-net/aspose.tasks/recurrencerangebase/
 
 Represents the recurrence range of recurring task.
 
-The RecurrenceRangeBase type exposes the following members:
 ## Properties
 | Name | Description |
 | :- | :- |
-|start|Gets or sets the start date of the recurrence range of the recurring task.|
+|<a id="member-start"></a><a id="member-start-e1d8424675bd281c0778"></a>[`start`](/tasks/python-net/aspose.tasks/recurrencerangebase/start/)|Gets or sets the start date of the recurrence range of the recurring task.|
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: RateScaleType
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2720
+weight: 2780
 url: /python-net/aspose.tasks/ratescaletype/
 ---
 
@@ -14,14 +14,14 @@ Specifies the rate scale type.
 ## Members
 | Member name | Description |
 | :- | :- |
-|UNDEFINED|Indicates Undefined rate scale type.|
-|MINUTE|Indicates Minute rate scale type.|
-|HOUR|Indicates Hour rate scale type.|
-|DAY|Indicates Day rate scale type.|
-|WEEK|Indicates Week rate scale type.|
-|MONTH|Indicates Month rate scale type.|
-|QUARTER|Indicates Quarter rate scale type.|
-|YEAR|Indicates Year rate scale type.|
+|<a id="member-UNDEFINED"></a>`UNDEFINED`|Indicates Undefined rate scale type.|
+|<a id="member-MINUTE"></a>`MINUTE`|Indicates Minute rate scale type.|
+|<a id="member-HOUR"></a>`HOUR`|Indicates Hour rate scale type.|
+|<a id="member-DAY"></a>`DAY`|Indicates Day rate scale type.|
+|<a id="member-WEEK"></a>`WEEK`|Indicates Week rate scale type.|
+|<a id="member-MONTH"></a>`MONTH`|Indicates Month rate scale type.|
+|<a id="member-QUARTER"></a>`QUARTER`|Indicates Quarter rate scale type.|
+|<a id="member-YEAR"></a>`YEAR`|Indicates Year rate scale type.|
 
 ### See Also
 

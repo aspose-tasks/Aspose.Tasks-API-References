@@ -14,10 +14,10 @@ Specifies value of '% Complete Type' field for Primavera activities.
 ## Members
 | Member name | Description |
 | :- | :- |
-|NONE|Not specified or not applicable.|
-|DURATION|Duration % Complete type.|
-|PHYSICAL|Physical % Complete type.|
-|UNITS|Units % Complete type.|
+|<a id="member-NONE"></a>`NONE`|Not specified or not applicable.|
+|<a id="member-DURATION"></a>`DURATION`|Duration % Complete type.|
+|<a id="member-PHYSICAL"></a>`PHYSICAL`|Physical % Complete type.|
+|<a id="member-UNITS"></a>`UNITS`|Units % Complete type.|
 
 ### See Also
 

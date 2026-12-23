@@ -3,7 +3,7 @@ title: WeekLabelDisplay
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2920
+weight: 2990
 url: /python-net/aspose.tasks/weeklabeldisplay/
 ---
 
@@ -14,9 +14,9 @@ Specifies how the week label displays.
 ## Members
 | Member name | Description |
 | :- | :- |
-|W|"w" label.|
-|WK|"wk" label.|
-|WEEK|"week" label.|
+|<a id="member-W"></a>`W`|"w" label.|
+|<a id="member-WK"></a>`WK`|"wk" label.|
+|<a id="member-WEEK"></a>`WEEK`|"week" label.|
 
 ### See Also
 

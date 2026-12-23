@@ -3,7 +3,7 @@ title: WeeklyRepetitionBase
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 1530
+weight: 1670
 url: /python-net/aspose.tasks/weeklyrepetitionbase/
 ---
 
@@ -11,11 +11,10 @@ url: /python-net/aspose.tasks/weeklyrepetitionbase/
 
 Represents a base class for repetitions in weekly recurrence pattern.
 
-The WeeklyRepetitionBase type exposes the following members:
 ## Properties
 | Name | Description |
 | :- | :- |
-|repetition_interval|Gets or sets a number of weeks which represents the interval in weeks between occurrences.|
+|<a id="member-repetition_interval"></a><a id="member-repetition_interval-52eab074b0cebf923a8f"></a>[`repetition_interval`](/tasks/python-net/aspose.tasks/weeklyrepetitionbase/repetition_interval/)|Gets or sets a number of weeks which represents the interval in weeks between occurrences.|
 
 ### See Also
 

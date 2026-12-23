@@ -3,7 +3,7 @@ title: HorizontalAlignment
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 390
+weight: 430
 url: /python-net/aspose.tasks.visualization/horizontalalignment/
 ---
 
@@ -14,8 +14,8 @@ Specifies how an object or text is horizontally aligned relative to another obje
 ## Members
 | Member name | Description |
 | :- | :- |
-|LEFT|The object is aligned on the left of the target element.|
-|RIGHT|The object is aligned on the right of the target element.|
+|<a id="member-LEFT"></a>`LEFT`|The object is aligned on the left of the target element.|
+|<a id="member-RIGHT"></a>`RIGHT`|The object is aligned on the right of the target element.|
 
 ### See Also
 

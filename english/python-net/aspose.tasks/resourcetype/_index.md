@@ -3,7 +3,7 @@ title: ResourceType
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2760
+weight: 2820
 url: /python-net/aspose.tasks/resourcetype/
 ---
 
@@ -14,9 +14,9 @@ Specifies the type of a resource.
 ## Members
 | Member name | Description |
 | :- | :- |
-|MATERIAL|Indicates Material resource type.|
-|WORK|Indicates Work resource type.|
-|COST|Indicates Cost resource type.|
+|<a id="member-MATERIAL"></a>`MATERIAL`|Indicates Material resource type.|
+|<a id="member-WORK"></a>`WORK`|Indicates Work resource type.|
+|<a id="member-COST"></a>`COST`|Indicates Cost resource type.|
 
 ### See Also
 

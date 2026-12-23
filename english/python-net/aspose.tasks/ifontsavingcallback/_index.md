@@ -3,7 +3,7 @@ title: IFontSavingCallback
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 500
+weight: 550
 url: /python-net/aspose.tasks/ifontsavingcallback/
 ---
 
@@ -11,11 +11,10 @@ url: /python-net/aspose.tasks/ifontsavingcallback/
 
 Represents a callback that is called to create resource to store fonts.
 
-The IFontSavingCallback type exposes the following members:
 ## Methods
 | Name | Description |
 | :- | :- |
-|font_saving(args)|The method to be called while saving of fonts.|
+|<a id="member-font_saving"></a><a id="member-font_saving-6d01680a3b887d210462"></a>[`font_saving(args)`](/tasks/python-net/aspose.tasks/ifontsavingcallback/font_saving/)|The method to be called while saving of fonts.|
 
 ### See Also
 

@@ -11,7 +11,7 @@ url: /python-net/aspose.tasks/apslayoutbuilderoutofmemoryexception/
 
 Represents exception which occurs when there is not enough memory to continue an image layout building.
 
-The ApsLayoutBuilderOutOfMemoryException type exposes the following members:
+**Inheritance:** [aspose.tasks.DotNetError](/tasks/python-net/aspose.tasks/dotneterror/)
 
 ### See Also
 

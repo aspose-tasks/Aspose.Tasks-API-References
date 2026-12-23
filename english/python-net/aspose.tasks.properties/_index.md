@@ -8,8 +8,6 @@ url: /python-net/aspose.tasks.properties/
 ---
 
 
-Contains classes for working with properties.
-
 ## Classes
 | Class | Description |
 | :- | :- |
@@ -18,6 +16,12 @@ Contains classes for working with properties.
 |[CustomProjectProperty](/tasks/python-net/aspose.tasks.properties/customprojectproperty/)|Represents a custom property.|
 |[CustomProjectPropertyCollection](/tasks/python-net/aspose.tasks.properties/customprojectpropertycollection/)|Represents a collection of custom project properties.|
 |[Property](/tasks/python-net/aspose.tasks.properties/property/)|Represents a base class of a property.|
+|[PropertyCollection](/tasks/python-net/aspose.tasks.properties/propertycollection/)|A base class of collection of properties.|
+|[PropertyKeyedCollection](/tasks/python-net/aspose.tasks.properties/propertykeyedcollection/)|A base class of collection of properties.|
+|[\_PropertyCollection\_220](/tasks/python-net/aspose.tasks.properties/_propertycollection_220/)|A base class of collection of properties.|
+|[\_PropertyCollection\_221](/tasks/python-net/aspose.tasks.properties/_propertycollection_221/)|A base class of collection of properties.|
+|[\_PropertyKeyedCollection\_223](/tasks/python-net/aspose.tasks.properties/_propertykeyedcollection_223/)|A base class of collection of properties.|
+|[\_PropertyKeyedCollection\_224](/tasks/python-net/aspose.tasks.properties/_propertykeyedcollection_224/)|A base class of collection of properties.|
 ## Enumerations
 | Enumeration | Description |
 | :- | :- |
