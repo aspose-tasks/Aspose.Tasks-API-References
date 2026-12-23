@@ -3,15 +3,13 @@ title: WebRequestEventArgs
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 1480
+weight: 1620
 url: /python-net/aspose.tasks/webrequesteventargs/
 ---
 
 ## WebRequestEventArgs class
 
 Provides arguments for the event that is raised when the client sends a web request to the Project Server's web API.
-
-The WebRequestEventArgs type exposes the following members:
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: WorkContourType
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2940
+weight: 3010
 url: /python-net/aspose.tasks/workcontourtype/
 ---
 
@@ -14,16 +14,20 @@ Specifies the contour of a work.
 ## Members
 | Member name | Description |
 | :- | :- |
-|UNDEFINED|The value was not defined in original project file.|
-|FLAT|Flat work contour.|
-|BACK_LOADED|BackLoaded work contour.|
-|FRONT_LOADED|FrontLoaded work contour.|
-|DOUBLE_PEAK|DoublePeak work contour.|
-|EARLY_PEAK|EarlyPeak work contour.|
-|LATE_PEAK|LatePeak work contour.|
-|BELL|Bell work contour.|
-|TURTLE|Turtle work contour.|
-|CONTOURED|Custom work contour.|
+|<a id="member-UNDEFINED"></a>`UNDEFINED`|The value was not defined in original project file.|
+|<a id="member-FLAT"></a>`FLAT`|Flat work contour.|
+|<a id="member-BACK_LOADED"></a>`BACK_LOADED`|BackLoaded work contour.|
+|<a id="member-FRONT_LOADED"></a>`FRONT_LOADED`|FrontLoaded work contour.|
+|<a id="member-DOUBLE_PEAK"></a>`DOUBLE_PEAK`|DoublePeak work contour.|
+|<a id="member-EARLY_PEAK"></a>`EARLY_PEAK`|EarlyPeak work contour.|
+|<a id="member-LATE_PEAK"></a>`LATE_PEAK`|LatePeak work contour.|
+|<a id="member-BELL"></a>`BELL`|Bell work contour.|
+|<a id="member-TURTLE"></a>`TURTLE`|Turtle work contour.|
+|<a id="member-CONTOURED"></a>`CONTOURED`|Custom work contour.|
+
+### Remarks
+
+While exporting into XML the Undefined values will be eliminated from resulting XML.
 
 ### See Also
 

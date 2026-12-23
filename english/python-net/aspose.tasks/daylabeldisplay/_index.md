@@ -3,7 +3,7 @@ title: DayLabelDisplay
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2440
+weight: 2490
 url: /python-net/aspose.tasks/daylabeldisplay/
 ---
 
@@ -14,9 +14,9 @@ Specifies how the day label displays.
 ## Members
 | Member name | Description |
 | :- | :- |
-|D|Sets the Days list in MS Project as d.|
-|DY|Sets the Days list in MS Project as dy.|
-|DAY|Sets the Days list in MS Project as day.|
+|<a id="member-D"></a>`D`|Sets the Days list in MS Project as d.|
+|<a id="member-DY"></a>`DY`|Sets the Days list in MS Project as dy.|
+|<a id="member-DAY"></a>`DAY`|Sets the Days list in MS Project as day.|
 
 ### See Also
 

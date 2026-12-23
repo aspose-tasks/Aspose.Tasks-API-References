@@ -3,7 +3,7 @@ title: IImageSavingCallback
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 510
+weight: 560
 url: /python-net/aspose.tasks/iimagesavingcallback/
 ---
 
@@ -11,11 +11,10 @@ url: /python-net/aspose.tasks/iimagesavingcallback/
 
 Represents a callback that is called to create resource to store images.
 
-The IImageSavingCallback type exposes the following members:
 ## Methods
 | Name | Description |
 | :- | :- |
-|image_saving(args)|The method to be called while saving of images.|
+|<a id="member-image_saving"></a><a id="member-image_saving-66c14262c586836b2406"></a>[`image_saving(args)`](/tasks/python-net/aspose.tasks/iimagesavingcallback/image_saving/)|The method to be called while saving of images.|
 
 ### See Also
 

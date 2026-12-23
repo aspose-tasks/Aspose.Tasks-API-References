@@ -8,8 +8,6 @@ url: /python-net/aspose.tasks.connectivity/
 ---
 
 
-Contains classes for working with Databases.
-
 ## Classes
 | Class | Description |
 | :- | :- |

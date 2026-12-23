@@ -3,7 +3,7 @@ title: TaskLinkType
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2810
+weight: 2880
 url: /python-net/aspose.tasks/tasklinktype/
 ---
 
@@ -14,10 +14,10 @@ Specifies the type of tasks dependency.
 ## Members
 | Member name | Description |
 | :- | :- |
-|FINISH_TO_FINISH|Finish-Finish relationship|
-|FINISH_TO_START|Finish-Start relationship|
-|START_TO_FINISH|Start-Finish relationship|
-|START_TO_START|Start-Start relationship|
+|<a id="member-FINISH_TO_FINISH"></a>`FINISH_TO_FINISH`|Finish-Finish relationship|
+|<a id="member-FINISH_TO_START"></a>`FINISH_TO_START`|Finish-Start relationship|
+|<a id="member-START_TO_FINISH"></a>`START_TO_FINISH`|Start-Finish relationship|
+|<a id="member-START_TO_START"></a>`START_TO_START`|Start-Start relationship|
 
 ### See Also
 

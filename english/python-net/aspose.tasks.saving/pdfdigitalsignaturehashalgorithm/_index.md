@@ -14,11 +14,11 @@ Specifies digital hash algorithm used by digital signature.
 ## Members
 | Member name | Description |
 | :- | :- |
-|SHA1|Specifies a digital hash algorithm used by a digital signature.|
-|SHA256|Specifies a digital hash algorithm used by a digital signature.|
-|SHA384|Specifies a digital hash algorithm used by a digital signature.|
-|SHA512|Specifies a digital hash algorithm used by a digital signature.|
-|MD5|Specifies a digital hash algorithm used by a digital signature.|
+|<a id="member-SHA1"></a>`SHA1`|Specifies a digital hash algorithm used by a digital signature.|
+|<a id="member-SHA256"></a>`SHA256`|Specifies a digital hash algorithm used by a digital signature.|
+|<a id="member-SHA384"></a>`SHA384`|Specifies a digital hash algorithm used by a digital signature.|
+|<a id="member-SHA512"></a>`SHA512`|Specifies a digital hash algorithm used by a digital signature.|
+|<a id="member-MD5"></a>`MD5`|Specifies a digital hash algorithm used by a digital signature.|
 
 ### See Also
 

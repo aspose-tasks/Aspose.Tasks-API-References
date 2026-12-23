@@ -14,9 +14,9 @@ Specifies the PDF compliance level to output file.
 ## Members
 | Member name | Description |
 | :- | :- |
-|PDF15|PDF/15 level of compliance.|
-|PDF_A1A|PDF/A-1a level of compliance.|
-|PDF_A1B|PDF/A-1b level of compliance.|
+|<a id="member-PDF15"></a>`PDF15`|PDF/15 level of compliance.|
+|<a id="member-PDF_A1A"></a>`PDF_A1A`|PDF/A-1a level of compliance.|
+|<a id="member-PDF_A1B"></a>`PDF_A1B`|PDF/A-1b level of compliance.|
 
 ### See Also
 

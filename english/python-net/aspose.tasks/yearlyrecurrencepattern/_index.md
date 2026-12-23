@@ -3,7 +3,7 @@ title: YearlyRecurrencePattern
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 1590
+weight: 1730
 url: /python-net/aspose.tasks/yearlyrecurrencepattern/
 ---
 
@@ -11,16 +11,17 @@ url: /python-net/aspose.tasks/yearlyrecurrencepattern/
 
 Represents the set of parameters are used to create a yearly recurring task in a project.
 
-The YearlyRecurrencePattern type exposes the following members:
+**Inheritance:** [aspose.tasks.RecurrencePatternBase](/tasks/python-net/aspose.tasks/recurrencepatternbase/)
+
 ## Constructors
 | Name | Description |
 | :- | :- |
-|YearlyRecurrencePattern()|Initializes a new instance of the [YearlyRecurrencePattern](/tasks/python-net/aspose.tasks/yearlyrecurrencepattern/) class.|
+|<a id="member-__init__"></a><a id="member-__init__-eed2d76ccdb823a0a329"></a>[`YearlyRecurrencePattern()`](/tasks/python-net/aspose.tasks/yearlyrecurrencepattern/__init__/)|Initializes a new instance of the [YearlyRecurrencePattern](/tasks/python-net/aspose.tasks/yearlyrecurrencepattern/) class.|
 ## Properties
 | Name | Description |
 | :- | :- |
-|recurrence_range|Gets or sets the recurrence range.|
-|repetition|Gets or sets the recurring position pattern.|
+|[`recurrence_range`](/tasks/python-net/aspose.tasks/recurrencepatternbase/recurrence_range/)|Gets or sets the recurrence range. (Inherited from [RecurrencePatternBase](/tasks/python-net/aspose.tasks/recurrencepatternbase/))|
+|<a id="member-repetition"></a><a id="member-repetition-171abbfcfb2d376d268b"></a>[`repetition`](/tasks/python-net/aspose.tasks/yearlyrecurrencepattern/repetition/)|Gets or sets the recurring position pattern.|
 
 ### See Also
 

@@ -3,7 +3,7 @@ title: TaskStartDateType
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2820
+weight: 2890
 url: /python-net/aspose.tasks/taskstartdatetype/
 ---
 
@@ -14,9 +14,13 @@ Specifies the type of a task's start date.
 ## Members
 | Member name | Description |
 | :- | :- |
-|UNDEFINED|The field's value was not defined in original project file.|
-|PROJECT_START_DATE|Project start date|
-|CURRENT_DATE|Current date|
+|<a id="member-UNDEFINED"></a>`UNDEFINED`|The field's value was not defined in original project file.|
+|<a id="member-PROJECT_START_DATE"></a>`PROJECT_START_DATE`|Project start date|
+|<a id="member-CURRENT_DATE"></a>`CURRENT_DATE`|Current date|
+
+### Remarks
+
+While exporting into XML the Undefined values will be eliminated from resulting XML.
 
 ### See Also
 

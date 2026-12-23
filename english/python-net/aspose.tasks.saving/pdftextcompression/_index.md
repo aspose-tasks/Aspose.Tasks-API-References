@@ -14,8 +14,8 @@ Specifies a type of compression applied to all content in the PDF file except im
 ## Members
 | Member name | Description |
 | :- | :- |
-|NONE|No compression.|
-|FLATE|Flate compression.|
+|<a id="member-NONE"></a>`NONE`|No compression.|
+|<a id="member-FLATE"></a>`FLATE`|Flate compression.|
 
 ### See Also
 

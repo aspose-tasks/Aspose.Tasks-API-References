@@ -3,7 +3,7 @@ title: OutlineValueType
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2690
+weight: 2740
 url: /python-net/aspose.tasks/outlinevaluetype/
 ---
 
@@ -14,14 +14,14 @@ Specifies the type of an outline value.
 ## Members
 | Member name | Description |
 | :- | :- |
-|NULL|Indicates Null outline value type.|
-|DATE|Indicates Date outline value type.|
-|DURATION|Indicates Duration outline value type.|
-|COST|Indicates Cost outline value type.|
-|NUMBER|Indicates Number outline value type.|
-|FLAG|Indicates Flag outline value type.|
-|TEXT|Indicates Text outline value type.|
-|FINISH_DATE|Indicates Finish Date outline value type.|
+|<a id="member-NULL"></a>`NULL`|Indicates `None` outline value type.|
+|<a id="member-DATE"></a>`DATE`|Indicates Date outline value type.|
+|<a id="member-DURATION"></a>`DURATION`|Indicates Duration outline value type.|
+|<a id="member-COST"></a>`COST`|Indicates Cost outline value type.|
+|<a id="member-NUMBER"></a>`NUMBER`|Indicates Number outline value type.|
+|<a id="member-FLAG"></a>`FLAG`|Indicates Flag outline value type.|
+|<a id="member-TEXT"></a>`TEXT`|Indicates Text outline value type.|
+|<a id="member-FINISH_DATE"></a>`FINISH_DATE`|Indicates Finish Date outline value type.|
 
 ### See Also
 

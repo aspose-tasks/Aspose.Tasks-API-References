@@ -3,7 +3,7 @@ title: OrdinalNumber
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2680
+weight: 2730
 url: /python-net/aspose.tasks/ordinalnumber/
 ---
 
@@ -14,11 +14,11 @@ Represents an ordinal number in the instance of [RecurringTaskInfo](/tasks/pytho
 ## Members
 | Member name | Description |
 | :- | :- |
-|FIRST|The first element.|
-|SECOND|The second element.|
-|THIRD|The third element.|
-|FOURTH|The fourth element.|
-|LAST|The last element.|
+|<a id="member-FIRST"></a>`FIRST`|The first element.|
+|<a id="member-SECOND"></a>`SECOND`|The second element.|
+|<a id="member-THIRD"></a>`THIRD`|The third element.|
+|<a id="member-FOURTH"></a>`FOURTH`|The fourth element.|
+|<a id="member-LAST"></a>`LAST`|The last element.|
 
 ### See Also
 

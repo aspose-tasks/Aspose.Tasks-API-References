@@ -8,8 +8,6 @@ url: /python-net/aspose.tasks.riskanalysis/
 ---
 
 
-Contains classes for creating Risk Analysis Report.
-
 ## Classes
 | Class | Description |
 | :- | :- |
@@ -23,6 +21,6 @@ Contains classes for creating Risk Analysis Report.
 ## Enumerations
 | Enumeration | Description |
 | :- | :- |
-|[ConfidenceLevel](/tasks/python-net/aspose.tasks.riskanalysis/confidencelevel/)|Specifies supported confidence levels used in risk analysis that correspond to <br/>            the percentage of the time the actual values will be within optimistic and pessimistic estimates.|
+|[ConfidenceLevel](/tasks/python-net/aspose.tasks.riskanalysis/confidencelevel/)|Specifies supported confidence levels used in risk analysis that correspond to the percentage of the time the actual values will be within optimistic and pessimistic estimates.|
 |[ProbabilityDistributionType](/tasks/python-net/aspose.tasks.riskanalysis/probabilitydistributiontype/)|Specifies types of supported probability distributions.|
 |[RiskItemType](/tasks/python-net/aspose.tasks.riskanalysis/riskitemtype/)|Specifies task fields for which the statistical information is gathered during risk analysis.|

@@ -14,16 +14,16 @@ Specifies permissions to use for accessing a PDF document.
 ## Members
 | Member name | Description |
 | :- | :- |
-|NONE|Specifies permissions to use for accessing a PDF document.|
-|PRINTING|Specifies permissions to use for accessing a PDF document.|
-|MODIFY_CONTENTS|Specifies permissions to use for accessing a PDF document.|
-|CONTENT_COPY|Specifies permissions to use for accessing a PDF document.|
-|MODIFY_ANNOTATIONS|Specifies permissions to use for accessing a PDF document.|
-|FILL_IN|Specifies permissions to use for accessing a PDF document.|
-|CONTENT_COPY_FOR_ACCESSIBILITY|Specifies permissions to use for accessing a PDF document.|
-|DOCUMENT_ASSEMBLY|Specifies permissions to use for accessing a PDF document.|
-|HIGH_RESOLUTION_PRINTING|Specifies permissions to use for accessing a PDF document.|
-|ALLOW_ALL|Specifies permissions to use for accessing a PDF document.|
+|<a id="member-NONE"></a>`NONE`|Specifies permissions to use for accessing a PDF document.|
+|<a id="member-PRINTING"></a>`PRINTING`|Specifies permissions to use for accessing a PDF document.|
+|<a id="member-MODIFY_CONTENTS"></a>`MODIFY_CONTENTS`|Specifies permissions to use for accessing a PDF document.|
+|<a id="member-CONTENT_COPY"></a>`CONTENT_COPY`|Specifies permissions to use for accessing a PDF document.|
+|<a id="member-MODIFY_ANNOTATIONS"></a>`MODIFY_ANNOTATIONS`|Specifies permissions to use for accessing a PDF document.|
+|<a id="member-FILL_IN"></a>`FILL_IN`|Specifies permissions to use for accessing a PDF document.|
+|<a id="member-CONTENT_COPY_FOR_ACCESSIBILITY"></a>`CONTENT_COPY_FOR_ACCESSIBILITY`|Specifies permissions to use for accessing a PDF document.|
+|<a id="member-DOCUMENT_ASSEMBLY"></a>`DOCUMENT_ASSEMBLY`|Specifies permissions to use for accessing a PDF document.|
+|<a id="member-HIGH_RESOLUTION_PRINTING"></a>`HIGH_RESOLUTION_PRINTING`|Specifies permissions to use for accessing a PDF document.|
+|<a id="member-ALLOW_ALL"></a>`ALLOW_ALL`|Specifies permissions to use for accessing a PDF document.|
 
 ### See Also
 

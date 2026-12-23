@@ -3,7 +3,7 @@ title: GraphicalIndicatorCriteriaType
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2560
+weight: 2610
 url: /python-net/aspose.tasks/graphicalindicatorcriteriatype/
 ---
 
@@ -14,9 +14,9 @@ Represents placement of graphical indicator criteria.
 ## Members
 | Member name | Description |
 | :- | :- |
-|NON_SUMMARY_ROWS|Represents non summary rows.|
-|SUMMARY_ROWS|Represents summary rows.|
-|PROJECT_SUMMARY|Represents project summary task row.|
+|<a id="member-NON_SUMMARY_ROWS"></a>`NON_SUMMARY_ROWS`|Represents non summary rows.|
+|<a id="member-SUMMARY_ROWS"></a>`SUMMARY_ROWS`|Represents summary rows.|
+|<a id="member-PROJECT_SUMMARY"></a>`PROJECT_SUMMARY`|Represents project summary task row.|
 
 ### See Also
 

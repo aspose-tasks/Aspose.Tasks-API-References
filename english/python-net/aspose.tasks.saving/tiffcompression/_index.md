@@ -14,11 +14,11 @@ Specifies what type of compression to apply when saving pages to the TIFF format
 ## Members
 | Member name | Description |
 | :- | :- |
-|NONE|Specifies no compression.|
-|RLE|Specifies the RLE compression scheme.|
-|CCITT3|Specifies the CCITT3 compression scheme.|
-|CCITT4|Specifies the CCITT4 compression scheme.|
-|LZW|Specifies the LZW compression scheme.|
+|<a id="member-NONE"></a>`NONE`|Specifies no compression.|
+|<a id="member-RLE"></a>`RLE`|Specifies the RLE compression scheme.|
+|<a id="member-CCITT3"></a>`CCITT3`|Specifies the CCITT3 compression scheme.|
+|<a id="member-CCITT4"></a>`CCITT4`|Specifies the CCITT4 compression scheme.|
+|<a id="member-LZW"></a>`LZW`|Specifies the LZW compression scheme.|
 
 ### See Also
 

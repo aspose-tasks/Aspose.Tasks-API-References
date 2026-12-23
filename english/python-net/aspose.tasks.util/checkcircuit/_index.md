@@ -3,7 +3,7 @@ title: CheckCircuit
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 10
+weight: 30
 url: /python-net/aspose.tasks.util/checkcircuit/
 ---
 
@@ -11,17 +11,18 @@ url: /python-net/aspose.tasks.util/checkcircuit/
 
 Checks a tree (of tasks) whether it contains a circuit.
 
-The CheckCircuit type exposes the following members:
+**Inheritance:** [aspose.tasks.util.\_TreeAlgorithmBase\_351](/tasks/python-net/aspose.tasks.util/_treealgorithmbase_351/)
+
 ## Constructors
 | Name | Description |
 | :- | :- |
-|CheckCircuit()|Initializes a new instance of the [CheckCircuit](/tasks/python-net/aspose.tasks.util/checkcircuit/) class.|
+|<a id="member-__init__"></a><a id="member-__init__-927eef2125ebc4ac4a6c"></a>[`CheckCircuit()`](/tasks/python-net/aspose.tasks.util/checkcircuit/__init__/)|Initializes a new instance of the [CheckCircuit](/tasks/python-net/aspose.tasks.util/checkcircuit/) class.|
 ## Methods
 | Name | Description |
 | :- | :- |
-|alg(el, level)|Check if the specified object was already processed.|
-|pre_alg(el, level)|  |
-|post_alg(el, level)|  |
+|<a id="member-alg"></a><a id="member-alg-cad65fe4676ef350f15e"></a>[`alg(arg0, arg1)`](/tasks/python-net/aspose.tasks.util/checkcircuit/alg/)|Check if the specified object was already processed.|
+|[`post_alg(arg0, arg1)`](/tasks/python-net/aspose.tasks.util/_treealgorithmbase_351/post_alg/)|Called after processing of a node of a tree. (Inherited from [\_TreeAlgorithmBase\_351](/tasks/python-net/aspose.tasks.util/_treealgorithmbase_351/))|
+|[`pre_alg(arg0, arg1)`](/tasks/python-net/aspose.tasks.util/_treealgorithmbase_351/pre_alg/)|Called before processing of a node of a tree. (Inherited from [\_TreeAlgorithmBase\_351](/tasks/python-net/aspose.tasks.util/_treealgorithmbase_351/))|
 
 ### See Also
 

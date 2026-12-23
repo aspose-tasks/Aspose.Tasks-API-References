@@ -11,11 +11,14 @@ url: /python-net/aspose.tasks.leveling/levelingresult/
 
 Represents the results of resource leveling.
 
-The LevelingResult type exposes the following members:
 ## Constructors
 | Name | Description |
 | :- | :- |
-|LevelingResult()|Initializes a new instance of the [LevelingResult](/tasks/python-net/aspose.tasks.leveling/levelingresult/) class.|
+|<a id="member-__init__"></a><a id="member-__init__-ca25e7489d0a7f97cbc3"></a>[`LevelingResult()`](/tasks/python-net/aspose.tasks.leveling/levelingresult/__init__/)|Initializes a new instance of the [LevelingResult](/tasks/python-net/aspose.tasks.leveling/levelingresult/) class.|
+## Properties
+| Name | Description |
+| :- | :- |
+|<a id="member-affected_tasks"></a><a id="member-affected_tasks-e1b8d952a6353642ac74"></a>[`affected_tasks`](/tasks/python-net/aspose.tasks.leveling/levelingresult/affected_tasks/)|Gets a set of tasks affected by resource leveling.|
 
 ### See Also
 

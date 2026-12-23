@@ -3,7 +3,7 @@ title: ResourceExportType
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2750
+weight: 2810
 url: /python-net/aspose.tasks/resourceexporttype/
 ---
 
@@ -14,9 +14,9 @@ Specifies the resource export type for HTML format.
 ## Members
 | Member name | Description |
 | :- | :- |
-|NO_EXPORT|No export.|
-|AS_FILE|Export as a file.|
-|AS_EMBEDDED|Exported as an embedded resource.|
+|<a id="member-NO_EXPORT"></a>`NO_EXPORT`|No export.|
+|<a id="member-AS_FILE"></a>`AS_FILE`|Export as a file.|
+|<a id="member-AS_EMBEDDED"></a>`AS_EMBEDDED`|Exported as an embedded resource.|
 
 ### See Also
 

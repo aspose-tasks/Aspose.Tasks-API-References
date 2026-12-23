@@ -14,11 +14,11 @@ Specifies duration type of Primavera activity.
 ## Members
 | Member name | Description |
 | :- | :- |
-|NONE|Not specified or not applicable.|
-|FIXED_DURATION_UNITS|'Fixed Duration And Units' duration type|
-|FIXED_DURATION_UNITS_TIME|'Fixed Duration And Units/Time' duration type|
-|FIXED_UNITS|'Fixed Units' duration type|
-|FIXED_UNITS_TIME|'Fixed Units/Time' duration type|
+|<a id="member-NONE"></a>`NONE`|Not specified or not applicable.|
+|<a id="member-FIXED_DURATION_UNITS"></a>`FIXED_DURATION_UNITS`|'Fixed Duration And Units' duration type|
+|<a id="member-FIXED_DURATION_UNITS_TIME"></a>`FIXED_DURATION_UNITS_TIME`|'Fixed Duration And Units/Time' duration type|
+|<a id="member-FIXED_UNITS"></a>`FIXED_UNITS`|'Fixed Units' duration type|
+|<a id="member-FIXED_UNITS_TIME"></a>`FIXED_UNITS_TIME`|'Fixed Units/Time' duration type|
 
 ### See Also
 

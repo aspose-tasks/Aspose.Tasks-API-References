@@ -3,7 +3,7 @@ title: TasksException
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 1240
+weight: 1370
 url: /python-net/aspose.tasks/tasksexception/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.tasks/tasksexception/
 
 Represents the standard internal exception type.
 
-The TasksException type exposes the following members:
+**Inheritance:** [aspose.tasks.DotNetError](/tasks/python-net/aspose.tasks/dotneterror/)
 
 ### See Also
 

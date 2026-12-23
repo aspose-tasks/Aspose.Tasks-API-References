@@ -3,7 +3,7 @@ title: RecalculationValidationException
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 950
+weight: 1070
 url: /python-net/aspose.tasks/recalculationvalidationexception/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.tasks/recalculationvalidationexception/
 
 Represents an exception which is thrown when errors are found in project after recalculation.
 
-The RecalculationValidationException type exposes the following members:
+**Inheritance:** [aspose.tasks.ValidationException](/tasks/python-net/aspose.tasks/validationexception/)
 
 ### See Also
 

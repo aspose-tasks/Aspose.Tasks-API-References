@@ -3,7 +3,7 @@ title: CompoundDocumentHeaderException
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 180
+weight: 200
 url: /python-net/aspose.tasks/compounddocumentheaderexception/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.tasks/compounddocumentheaderexception/
 
 Represents an exception which is thrown when the header of MPP file is broken.
 
-The CompoundDocumentHeaderException type exposes the following members:
+**Inheritance:** [aspose.tasks.DotNetError](/tasks/python-net/aspose.tasks/dotneterror/)
 
 ### See Also
 

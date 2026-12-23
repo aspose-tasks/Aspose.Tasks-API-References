@@ -3,7 +3,7 @@ title: DailyRecurrencePattern
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 220
+weight: 240
 url: /python-net/aspose.tasks/dailyrecurrencepattern/
 ---
 
@@ -11,16 +11,17 @@ url: /python-net/aspose.tasks/dailyrecurrencepattern/
 
 Represents the set of parameters are used to create a daily recurring task in a project.
 
-The DailyRecurrencePattern type exposes the following members:
+**Inheritance:** [aspose.tasks.RecurrencePatternBase](/tasks/python-net/aspose.tasks/recurrencepatternbase/)
+
 ## Constructors
 | Name | Description |
 | :- | :- |
-|DailyRecurrencePattern()|Initializes a new instance of the [DailyRecurrencePattern](/tasks/python-net/aspose.tasks/dailyrecurrencepattern/) class.|
+|<a id="member-__init__"></a><a id="member-__init__-0fde25173d6f11648326"></a>[`DailyRecurrencePattern()`](/tasks/python-net/aspose.tasks/dailyrecurrencepattern/__init__/)|Initializes a new instance of the [DailyRecurrencePattern](/tasks/python-net/aspose.tasks/dailyrecurrencepattern/) class.|
 ## Properties
 | Name | Description |
 | :- | :- |
-|recurrence_range|Gets or sets the recurrence range.|
-|repetition|Gets or sets the pattern of repetitions in daily recurrence pattern.|
+|[`recurrence_range`](/tasks/python-net/aspose.tasks/recurrencepatternbase/recurrence_range/)|Gets or sets the recurrence range. (Inherited from [RecurrencePatternBase](/tasks/python-net/aspose.tasks/recurrencepatternbase/))|
+|<a id="member-repetition"></a><a id="member-repetition-45785e21a13833f9b42f"></a>[`repetition`](/tasks/python-net/aspose.tasks/dailyrecurrencepattern/repetition/)|Gets or sets the pattern of repetitions in daily recurrence pattern.|
 
 ### See Also
 

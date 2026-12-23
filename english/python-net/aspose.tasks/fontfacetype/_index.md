@@ -3,7 +3,7 @@ title: FontFaceType
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 2540
+weight: 2590
 url: /python-net/aspose.tasks/fontfacetype/
 ---
 
@@ -14,10 +14,10 @@ Enumerates font face types
 ## Members
 | Member name | Description |
 | :- | :- |
-|NOT_SPECIFIED|Font type is not specified.|
-|TTF|The true type font.|
-|EOT|The EOT font.|
-|WOFF|The WOFF font.|
+|<a id="member-NOT_SPECIFIED"></a>`NOT_SPECIFIED`|Font type is not specified.|
+|<a id="member-TTF"></a>`TTF`|The `True` type font.|
+|<a id="member-EOT"></a>`EOT`|The EOT font.|
+|<a id="member-WOFF"></a>`WOFF`|The WOFF font.|
 
 ### See Also
 

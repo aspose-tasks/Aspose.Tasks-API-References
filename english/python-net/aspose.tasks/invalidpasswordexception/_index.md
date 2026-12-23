@@ -3,7 +3,7 @@ title: InvalidPasswordException
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 550
+weight: 610
 url: /python-net/aspose.tasks/invalidpasswordexception/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.tasks/invalidpasswordexception/
 
 Represents the exception type which is thrown when password protected file opening with wrong password.
 
-The InvalidPasswordException type exposes the following members:
+**Inheritance:** [aspose.tasks.TasksException](/tasks/python-net/aspose.tasks/tasksexception/)
 
 ### See Also
 

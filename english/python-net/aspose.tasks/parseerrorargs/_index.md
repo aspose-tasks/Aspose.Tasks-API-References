@@ -3,7 +3,7 @@ title: ParseErrorArgs
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 730
+weight: 820
 url: /python-net/aspose.tasks/parseerrorargs/
 ---
 
@@ -11,13 +11,13 @@ url: /python-net/aspose.tasks/parseerrorargs/
 
 Provides data for the [ParseErrorCallback](/tasks/python-net/aspose.tasks/parseerrorcallback/) delegate.
 
-The ParseErrorArgs type exposes the following members:
 ## Properties
 | Name | Description |
 | :- | :- |
-|field_name|Gets the object field name.|
-|field_type|Gets the object field type.|
-|invalid_value|Gets the string value which raised an exception.|
+|<a id="member-exception"></a><a id="member-exception-8ad3bd635a02ef1475a4"></a>[`exception`](/tasks/python-net/aspose.tasks/parseerrorargs/exception/)|Gets the raised exception during parsing string value.|
+|<a id="member-field_name"></a><a id="member-field_name-efe86c5c16fe520ef2a1"></a>[`field_name`](/tasks/python-net/aspose.tasks/parseerrorargs/field_name/)|Gets the object field name.|
+|<a id="member-field_type"></a><a id="member-field_type-1b7596fa27323dcf5854"></a>[`field_type`](/tasks/python-net/aspose.tasks/parseerrorargs/field_type/)|Gets the object field type.|
+|<a id="member-invalid_value"></a><a id="member-invalid_value-08d5abac0eb01af1458b"></a>[`invalid_value`](/tasks/python-net/aspose.tasks/parseerrorargs/invalid_value/)|Gets the string value which raised an exception.|
 
 ### See Also
 

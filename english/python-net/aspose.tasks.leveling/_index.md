@@ -8,8 +8,6 @@ url: /python-net/aspose.tasks.leveling/
 ---
 
 
-Contains classes necessary to work with resource leveling.
-
 ## Classes
 | Class | Description |
 | :- | :- |

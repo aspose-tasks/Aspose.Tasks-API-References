@@ -8,8 +8,6 @@ url: /python-net/aspose.tasks.primavera/
 ---
 
 
-Contains classes necessary to work with Primavera-specific formats (XER, Primavera XML).
-
 ## Classes
 | Class | Description |
 | :- | :- |

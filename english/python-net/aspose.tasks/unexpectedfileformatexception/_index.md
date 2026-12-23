@@ -3,7 +3,7 @@ title: UnexpectedFileFormatException
 second_title: Aspose.Tasks for Python via .NET API Reference
 description: 
 type: docs
-weight: 1320
+weight: 1460
 url: /python-net/aspose.tasks/unexpectedfileformatexception/
 ---
 
@@ -11,7 +11,7 @@ url: /python-net/aspose.tasks/unexpectedfileformatexception/
 
 Represents an exception which is thrown when file format has unexpected format or structure.
 
-The UnexpectedFileFormatException type exposes the following members:
+**Inheritance:** [aspose.tasks.TasksException](/tasks/python-net/aspose.tasks/tasksexception/)
 
 ### See Also
 
